@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBrowser - 自定义浏览器</title>
+    <link rel="stylesheet" href="kids-styles.css">
+    <style>
+        .browser-container {
+            min-height: 80vh;
+            background: var(--bg-primary);
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+            margin: 2rem 0;
+        }
+        
+        .browser-header {
+            background: var(--bg-secondary);
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .browser-controls {
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .control-btn {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .control-btn.close {
+            background: #ff5f56;
+        }
+        
+        .control-btn.minimize {
+            background: #ffbd2e;
+        }
+        
+        .control-btn.maximize {
+            background: #27ca3f;
+        }
+        
+        .search-bar {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 0.5rem 1rem;
+            gap: 0.5rem;
+        }
+        
+        .search-bar input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            color: var(--text-primary);
+            outline: none;
+            font-size: 1rem;
+        }
+        
+        .search-bar button {
+            background: var(--accent-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .search-bar button:hover {
+            background: var(--accent-secondary);
+            transform: scale(1.05);
+        }
+        
+        .browser-body {
+            height: 600px;
+            position: relative;
+            background: white;
+        }
+        
+        .browser-content {
+            height: 100%;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+        
+        .search-results {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .search-result-item {
+            padding: 1.5rem;
+            border-bottom: 1px solid #e0e0e0;
+            transition: background 0.3s ease;
+        }
+        
+        .search-result-item:hover {
+            background: #f5f5f5;
+        }
+        
+        .search-result-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        .search-result-title a {
+            color: #1a0dab;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .search-result-title a:hover {
+            color: #1700c1;
+            text-decoration: underline;
+        }
+        
+        .search-result-url {
+            color: #006621;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .search-result-description {
+            color: #545454;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .search-stats {
+            color: #70757a;
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .search-engine-info {
+            background: var(--bg-secondary);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        
+        .search-engine-info h3 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .search-engine-info p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body class="bg-gradient-blue">
+    <header id="header">
+        <nav>
+            <div class="logo">CodeKid</div>
+            <div class="nav-controls">
+                <ul>
+                    <li><a href="kids.html">首页</a></li>
+                    <li><a href="kids-tutorials.html">编程教程</a></li>
+                    <li><a href="kids-projects.html">创意项目</a></li>
+                    <li><a href="kids-resources.html">学习资源</a></li>
+                    <li><a href="kids-browser.html" class="active">CodeBrowser</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button class="theme-btn" data-theme="blue">🔵</button>
+                    <button class="theme-btn" data-theme="purple">🟣</button>
+                    <button class="theme-btn" data-theme="pink">💖</button>
+                    <button class="theme-btn" data-theme="dark">🌙</button>
+                    <button class="theme-btn" data-theme="light">☀️</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    探索互联网的世界
+                </div>
+                <h1>Code<span class="highlight">Browser</span></h1>
+                <p>这是一个专为你设计的浏览器，拥有自己的搜索引擎，让你安全、高效地浏览互联网。</p>
+                <div class="hero-buttons">
+                    <a href="#browser" class="btn-primary">开始浏览</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-animation">
+                    <div class="code-line"># CodeBrowser</div>
+                    <div class="code-line">def search(query):</div>
+                    <div class="code-line">    return get_results(query)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="browser" class="section">
+            <div class="container">
+                <div class="browser-container">
+                    <div class="browser-header">
+                        <div class="browser-controls">
+                            <button class="control-btn close"></button>
+                            <button class="control-btn minimize"></button>
+                            <button class="control-btn maximize"></button>
+                        </div>
+                        <div class="search-bar">
+                            <input type="text" id="search-input" placeholder="搜索你想了解的内容...">
+                            <button id="search-btn">🔍</button>
+                        </div>
+                    </div>
+                    <div class="browser-body">
+                        <div class="browser-content">
+                            <div class="search-engine-info">
+                                <h3>CodeSearch - 你专属的搜索引擎</h3>
+                                <p>CodeSearch是一个专为编程学习者设计的搜索引擎，它能够帮助你快速找到编程相关的学习资源、教程和代码示例。</p>
+                                <p>尝试搜索：Python教程、HTML基础、游戏开发、Scratch编程等</p>
+                            </div>
+                            <div id="search-results" class="search-results">
+                                <div class="search-stats">搜索结果将显示在这里</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">CodeKid</div>
+            <p class="footer-text">专为12岁+青少年设计的编程学习平台</p>
+            <div class="footer-links">
+                <a href="kids.html">首页</a>
+                <a href="kids-tutorials.html">编程教程</a>
+                <a href="kids-projects.html">创意项目</a>
+                <a href="kids-resources.html">学习资源</a>
+                <a href="kids-browser.html">CodeBrowser</a>
+            </div>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.6;">© 2026 CodeKid. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="kids-script.js"></script>
+    <script>
+        // 搜索引擎功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('search-input');
+            const searchBtn = document.getElementById('search-btn');
+            const searchResults = document.getElementById('search-results');
+            
+            // 搜索数据
+            const searchDatabase = [
+                // CodeKid 内部资源
+                {
+                    title: "Python基础教程 - CodeKid",
+                    url: "kids-tutorials.html",
+                    description: "学习Python编程的基础知识，包括变量、数据类型、控制流和函数等核心概念。"
+                },
+                {
+                    title: "Scratch游戏制作 - CodeKid",
+                    url: "kids-tutorials.html",
+                    description: "使用Scratch创建有趣的游戏，培养编程思维和创意能力。"
+                },
+                {
+                    title: "网页开发基础 - CodeKid",
+                    url: "kids-tutorials.html",
+                    description: "学习HTML和CSS，创建自己的网页，了解网页开发的基本原理。"
+                },
+                {
+                    title: "Python小游戏开发 - CodeKid",
+                    url: "kids-projects.html",
+                    description: "使用Python创建简单的游戏，如猜数字游戏和贪吃蛇游戏。"
+                },
+                {
+                    title: "编程学习资源 - CodeKid",
+                    url: "kids-resources.html",
+                    description: "收集了适合青少年的编程学习资源，包括视频教程、书籍和在线工具。"
+                },
+                {
+                    title: "创意编程项目 - CodeKid",
+                    url: "kids-projects.html",
+                    description: "各种有趣的创意编程项目，从初级到高级，适合不同水平的学习者。"
+                },
+                
+                // 编程教程
+                {
+                    title: "Python官方文档",
+                    url: "https://docs.python.org/zh-cn/3/",
+                    description: "Python官方文档，包含完整的Python语言参考和标准库文档。"
+                },
+                {
+                    title: "W3Schools HTML教程",
+                    url: "https://www.w3schools.com/html/",
+                    description: "W3Schools的HTML教程，包含详细的HTML标签和属性说明。"
+                },
+                {
+                    title: "MDN Web Docs",
+                    url: "https://developer.mozilla.org/zh-CN/docs/Web",
+                    description: "Mozilla开发者网络，提供Web开发相关的详细文档和教程。"
+                },
+                {
+                    title: "Scratch官方网站",
+                    url: "https://scratch.mit.edu/",
+                    description: "Scratch官方网站，提供Scratch编程环境和社区。"
+                },
+                
+                // 在线学习平台
+                {
+                    title: "Coursera编程课程",
+                    url: "https://www.coursera.org/courses?query=programming",
+                    description: "Coursera平台上的编程相关课程，由顶尖大学和机构提供。"
+                },
+                {
+                    title: "Udemy编程课程",
+                    url: "https://www.udemy.com/courses/development/programming-languages/",
+                    description: "Udemy平台上的编程课程，涵盖各种编程语言和技术。"
+                },
+                {
+                    title: "Codecademy交互式编程学习",
+                    url: "https://www.codecademy.com/",
+                    description: "交互式编程学习平台，提供各种编程语言的实践练习。"
+                },
+                
+                // 编程社区和论坛
+                {
+                    title: "Stack Overflow",
+                    url: "https://stackoverflow.com/",
+                    description: "全球最大的编程问答社区，解决各种编程问题。"
+                },
+                {
+                    title: "GitHub",
+                    url: "https://github.com/",
+                    description: "全球最大的代码托管平台，也是开源项目的集散地。"
+                },
+                {
+                    title: "知乎编程话题",
+                    url: "https://www.zhihu.com/topic/19552832/hot",
+                    description: "知乎上的编程相关话题，包含各种编程问题和讨论。"
+                },
+                
+                // 社交媒体平台
+                {
+                    title: "微信公众号 - 编程爱好者",
+                    url: "https://weixin.qq.com/",
+                    description: "微信上的编程相关公众号，分享编程知识和技巧。"
+                },
+                {
+                    title: "抖音编程教程",
+                    url: "https://www.douyin.com/",
+                    description: "抖音上的编程教程视频，通过短视频学习编程知识。"
+                },
+                {
+                    title: "B站编程区",
+                    url: "https://www.bilibili.com/video/BV1YbDWBEEYP/",
+                    description: "B站上的编程相关视频，包括各种编程语言的教程。"
+                },
+                
+                // 工具和资源
+                {
+                    title: "在线代码编辑器 - CodePen",
+                    url: "https://codepen.io/",
+                    description: "在线代码编辑器，可以编写和分享HTML、CSS和JavaScript代码。"
+                },
+                {
+                    title: "在线Python编译器",
+                    url: "https://www.onlinegdb.com/online_python_compiler",
+                    description: "在线Python编译器，可以直接在浏览器中运行Python代码。"
+                },
+                {
+                    title: "编程字体推荐",
+                    url: "https://www.programmingfonts.org/",
+                    description: "适合编程的字体推荐，提高代码阅读体验。"
+                }
+            ];
+            
+            // 搜索功能
+            function performSearch(query) {
+                if (!query.trim()) {
+                    searchResults.innerHTML = '<div class="search-stats">请输入搜索关键词</div>';
+                    return;
+                }
+                
+                // 过滤搜索结果
+                const results = searchDatabase.filter(item => 
+                    item.title.toLowerCase().includes(query.toLowerCase()) ||
+                    item.description.toLowerCase().includes(query.toLowerCase())
+                );
+                
+                // 显示搜索结果
+                if (results.length === 0) {
+                    searchResults.innerHTML = `
+                        <div class="search-stats">未找到与 "${query}" 相关的结果</div>
+                    `;
+                } else {
+                    let resultsHTML = `
+                        <div class="search-stats">找到 ${results.length} 个与 "${query}" 相关的结果</div>
+                    `;
+                    
+                    results.forEach(item => {
+                        resultsHTML += `
+                            <div class="search-result-item">
+                                <a href="${item.url}" target="_blank" class="search-result-title">${item.title}</a>
+                                <div class="search-result-url">${item.url}</div>
+                                <div class="search-result-description">${item.description}</div>
+                            </div>
+                        `;
+                    });
+                    
+                    searchResults.innerHTML = resultsHTML;
+                }
+            }
+            
+            // 搜索按钮点击事件
+            searchBtn.addEventListener('click', function() {
+                const query = searchInput.value;
+                performSearch(query);
+            });
+            
+            // 回车键搜索
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    const query = searchInput.value;
+                    performSearch(query);
+                }
+            });
+            
+            // 控制按钮功能
+            document.querySelector('.control-btn.close').addEventListener('click', function() {
+                alert('关闭浏览器');
+            });
+            
+            document.querySelector('.control-btn.minimize').addEventListener('click', function() {
+                alert('最小化浏览器');
+            });
+            
+            document.querySelector('.control-btn.maximize').addEventListener('click', function() {
+                alert('最大化浏览器');
+            });
+        });
+    </script>
+</body>
+</html>

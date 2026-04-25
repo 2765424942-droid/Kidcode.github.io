@@ -1,0 +1,2393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>创意项目 - CodeKid</title>
+    <link rel="stylesheet" href="kids-styles.css">
+</head>
+<body class="bg-gradient-blue">
+    <header id="header">
+        <nav>
+            <div class="logo">CodeKid</div>
+            <div class="nav-controls">
+                <ul>
+                    <li><a href="kids.html">首页</a></li>
+                    <li><a href="kids-tutorials.html">编程教程</a></li>
+                    <li><a href="kids-projects.html" class="active">创意项目</a></li>
+                    <li><a href="kids-resources.html">学习资源</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button class="theme-btn" data-theme="blue">🔵</button>
+                    <button class="theme-btn" data-theme="purple">🟣</button>
+                    <button class="theme-btn" data-theme="pink">💖</button>
+                    <button class="theme-btn" data-theme="dark">🌙</button>
+                    <button class="theme-btn" data-theme="light">☀️</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    动手实践，创意无限
+                </div>
+                <h1>创意<span class="highlight">编程项目</span></h1>
+                <p>通过这些有趣的项目，将你所学的编程知识应用到实践中，创造属于你自己的作品！</p>
+                <div class="robot-reminder">
+                    <div class="robot-icon">🤖</div>
+                    <p>💡 提示：在代码块中，你可以使用 <strong>Ctrl+A</strong> 选择所有代码，然后 <strong>Ctrl+C</strong> 复制，<strong>Ctrl+V</strong> 粘贴到你的编辑器中。</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#beginner" class="btn-primary">初级项目</a>
+                    <a href="#intermediate" class="btn-secondary">中级项目</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-animation">
+                    <div class="code-line"># 创意项目示例</div>
+                    <div class="code-line">def create_game():</div>
+                    <div class="code-line">    print("开始你的创意之旅！")</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section">
+            <div class="section-header">
+                <h2>项目展示</h2>
+                <p>从简单到复杂，适合不同水平的创意编程项目</p>
+            </div>
+            
+            <div id="beginner" class="project-category">
+                <h3 class="category-title">🌱 初级项目</h3>
+                <p class="category-description">适合编程初学者的简单项目，帮助你巩固基础知识点。</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-icon">🎮</div>
+                        <h4>猜数字游戏</h4>
+                        <p>创建一个猜数字游戏，程序随机生成一个数字，玩家需要猜测这个数字。游戏会提示玩家猜测的数字是太大还是太小，直到玩家猜对为止。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这是一个经典的猜数字游戏，适合编程初学者。通过这个项目，你将学习如何使用随机数生成、用户输入处理、条件判断和循环等基本编程概念。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import random
+
+def guess_number():
+    """猜数字游戏"""
+    print("欢迎来到猜数字游戏！")
+    print("我已经想好了一个1到100之间的数字，你需要猜出来。")
+    
+    # 生成随机数
+    secret_number = random.randint(1, 100)
+    attempts = 0
+    
+    while True:
+        # 获取用户输入
+        guess = input("请输入你的猜测: ")
+        
+        # 验证输入
+        try:
+            guess = int(guess)
+        except ValueError:
+            print("请输入一个有效的数字！")
+            continue
+        
+        attempts += 1
+        
+        # 判断猜测结果
+        if guess < secret_number:
+            print("太小了！再试一次。")
+        elif guess > secret_number:
+            print("太大了！再试一次。")
+        else:
+            print(f"恭喜你！你猜对了！")
+            print(f"你用了{attempts}次尝试。")
+            break
+
+# 运行游戏
+if __name__ == "__main__":
+    guess_number()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为guess_number.py文件</li>
+                                <li>运行文件开始游戏</li>
+                                <li>按照提示输入你的猜测</li>
+                            </ol>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">基础</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">📝</div>
+                        <h4>个人日记程序</h4>
+                        <p>创建一个简单的日记程序，可以添加、查看和删除日记条目。这个程序将使用文件存储来保存你的日记内容，让你可以随时记录和回顾你的想法。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个个人日记程序允许你创建和管理个人日记。通过这个项目，你将学习如何使用文件操作、用户输入处理、菜单系统和基本的字符串处理等编程概念。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import os
+from datetime import datetime
+
+class Diary:
+    def __init__(self, filename="diary.txt"):
+        self.filename = filename
+        # 如果文件不存在，创建一个空文件
+        if not os.path.exists(self.filename):
+            with open(self.filename, 'w', encoding='utf-8') as f:
+                pass
+    
+    def add_entry(self):
+        """添加日记条目"""
+        date = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        print(f"\n添加新日记 - {date}")
+        print("请输入你的日记内容（输入 'exit' 结束）：")
+        
+        content = []
+        while True:
+            line = input(" > ")
+            if line.lower() == 'exit':
+                break
+            content.append(line)
+        
+        if content:
+            entry = f"\n[{date}]\n" + "\n".join(content) + "\n"
+            with open(self.filename, 'a', encoding='utf-8') as f:
+                f.write(entry)
+            print("日记添加成功！")
+        else:
+            print("日记内容为空，添加失败。")
+    
+    def view_entries(self):
+        """查看所有日记条目"""
+        try:
+            with open(self.filename, 'r', encoding='utf-8') as f:
+                content = f.read()
+            
+            if content:
+                print("\n=== 日记内容 ===")
+                print(content)
+            else:
+                print("\n日记为空，还没有添加任何条目。")
+        except Exception as e:
+            print(f"读取日记失败: {e}")
+    
+    def delete_entry(self):
+        """删除日记条目"""
+        try:
+            with open(self.filename, 'r', encoding='utf-8') as f:
+                lines = f.readlines()
+            
+            if not lines:
+                print("日记为空，没有可删除的条目。")
+                return
+            
+            # 显示所有条目并编号
+            entries = []
+            current_entry = []
+            
+            for line in lines:
+                if line.startswith('[') and ']' in line:
+                    if current_entry:
+                        entries.append(''.join(current_entry))
+                    current_entry = [line]
+                else:
+                    current_entry.append(line)
+            
+            if current_entry:
+                entries.append(''.join(current_entry))
+            
+            print("\n=== 日记条目 ===")
+            for i, entry in enumerate(entries, 1):
+                print(f"{i}. {entry.split('\n')[0]}")
+            
+            # 选择要删除的条目
+            try:
+                choice = int(input("\n请输入要删除的条目编号: "))
+                if 1 <= choice <= len(entries):
+                    entries.pop(choice - 1)
+                    
+                    # 写回文件
+                    with open(self.filename, 'w', encoding='utf-8') as f:
+                        f.writelines(entries)
+                    print("日记条目删除成功！")
+                else:
+                    print("无效的编号。")
+            except ValueError:
+                print("请输入有效的数字。")
+                
+        except Exception as e:
+            print(f"删除日记失败: {e}")
+    
+    def run(self):
+        """运行日记程序"""
+        while True:
+            print("\n=== 个人日记程序 ===")
+            print("1. 添加日记")
+            print("2. 查看日记")
+            print("3. 删除日记")
+            print("4. 退出")
+            
+            choice = input("请选择操作 (1-4): ")
+            
+            if choice == '1':
+                self.add_entry()
+            elif choice == '2':
+                self.view_entries()
+            elif choice == '3':
+                self.delete_entry()
+            elif choice == '4':
+                print("再见！")
+                break
+            else:
+                print("无效的选择，请重试。")
+
+# 运行日记程序
+if __name__ == "__main__":
+    diary = Diary()
+    diary.run()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为diary.py文件</li>
+                                <li>运行文件启动日记程序</li>
+                                <li>按照菜单提示进行操作</li>
+                                <li>日记内容会保存在同目录下的diary.txt文件中</li>
+                            </ol>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">文件操作</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🎨</div>
+                        <h4>Scratch动画</h4>
+                        <p>使用Scratch创建一个简单的动画故事，添加角色、背景和声音。Scratch是一个可视化编程工具，通过拖拽积木来编写程序，非常适合初学者。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个项目将教你如何使用Scratch创建一个简单的动画故事。你将学习如何添加角色、背景、动画效果和声音，以及如何使用Scratch的基本积木来控制角色的行为。</p>
+                            <h5>实现步骤：</h5>
+                            <ol>
+                                <li>打开Scratch网站：<a href="https://scratch.mit.edu" target="_blank">https://scratch.mit.edu</a></li>
+                                <li>点击"创建"按钮开始一个新项目</li>
+                                <li>添加角色：点击右下角的"选择角色"按钮，选择你喜欢的角色</li>
+                                <li>添加背景：点击右下角的"选择背景"按钮，选择适合的背景</li>
+                                <li>编写代码：使用Scratch的积木来控制角色的动画</li>
+                                <li>添加声音：点击"声音"选项卡，添加适合的音效</li>
+                                <li>测试和调整：运行你的动画，根据需要调整代码</li>
+                            </ol>
+                            <h5>Scratch代码示例：</h5>
+                            <p><strong>角色1代码：</strong></p>
+                            <pre><code>当绿旗被点击
+重复执行
+    移动 10 步
+    如果碰到边缘就反弹
+    下一个造型
+    等待 0.1 秒
+结束
+
+当收到广播 "开始故事"
+说 "大家好！" 2 秒
+移动到 x: -100 y: 0
+滑行 2 秒到 x: 0 y: 0
+说 "欢迎来到我的动画！" 3 秒</code></pre>
+                            <p><strong>角色2代码：</strong></p>
+                            <pre><code>当绿旗被点击
+隐藏
+
+当收到广播 "开始故事"
+显示
+移动到 x: 100 y: 0
+说 "你好！" 2 秒
+旋转 180 度
+移动 50 步
+说 "再见！" 2 秒
+隐藏</code></pre>
+                            <p><strong>背景代码：</strong></p>
+                            <pre><code>当绿旗被点击
+广播 "开始故事"
+播放背景音乐
+等待 10 秒
+停止所有声音</code></pre>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加更多角色和对话</li>
+                                <li>创建多个场景和背景</li>
+                                <li>添加交互元素，让用户可以控制故事的发展</li>
+                                <li>使用Scratch的画笔功能添加特效</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Scratch</span>
+                            <span class="tag">动画</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🌐</div>
+                        <h4>个人简介网页</h4>
+                        <p>使用HTML和CSS创建一个简单的个人简介网页，展示你的兴趣和爱好。这个项目将帮助你学习HTML的基本结构和CSS的样式设计。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个个人简介网页项目将帮助你学习如何使用HTML创建网页结构，以及如何使用CSS为网页添加样式。你将创建一个包含个人信息、兴趣爱好和联系方式的简单网页。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;我的个人简介&lt;/title&gt;
+    &lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #3498db;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .info-item {
+            margin-bottom: 15px;
+        }
+        
+        .info-item strong {
+            display: inline-block;
+            width: 120px;
+            color: #555;
+        }
+        
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .hobby-tag {
+            background-color: #e3f2fd;
+            color: #1976d2;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            list-style: none;
+        }
+        
+        .contact-info li {
+            margin-bottom: 10px;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;header&gt;
+            &lt;h1&gt;我的个人简介&lt;/h1&gt;
+            &lt;p class="subtitle"&gt;一名热爱编程的12岁学生&lt;/p&gt;
+        &lt;/header&gt;
+        
+        &lt;section&gt;
+            &lt;h2&gt;个人信息&lt;/h2&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;姓名：&lt;/strong&gt;
+                &lt;span&gt;小明&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;年龄：&lt;/strong&gt;
+                &lt;span&gt;12岁&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;学校：&lt;/strong&gt;
+                &lt;span&gt;某某小学&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;班级：&lt;/strong&gt;
+                &lt;span&gt;六年级一班&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section&gt;
+            &lt;h2&gt;兴趣爱好&lt;/h2&gt;
+            &lt;div class="hobbies"&gt;
+                &lt;span class="hobby-tag"&gt;编程&lt;/span&gt;
+                &lt;span class="hobby-tag"&gt;游戏&lt;/span&gt;
+                &lt;span class="hobby-tag"&gt;阅读&lt;/span&gt;
+                &lt;span class="hobby-tag"&gt;运动&lt;/span&gt;
+                &lt;span class="hobby-tag"&gt;音乐&lt;/span&gt;
+                &lt;span class="hobby-tag"&gt;绘画&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section&gt;
+            &lt;h2&gt;编程技能&lt;/h2&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;Python：&lt;/strong&gt;
+                &lt;span&gt;基础到中级&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;HTML/CSS：&lt;/strong&gt;
+                &lt;span&gt;基础&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class="info-item"&gt;
+                &lt;strong&gt;Scratch：&lt;/strong&gt;
+                &lt;span&gt;中级&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section&gt;
+            &lt;h2&gt;联系方式&lt;/h2&gt;
+            &lt;ul class="contact-info"&gt;
+                &lt;li&gt;邮箱：example@example.com&lt;/li&gt;
+                &lt;li&gt;QQ：123456789&lt;/li&gt;
+                &lt;li&gt;微信：wechat_example&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/section&gt;
+        
+        &lt;footer&gt;
+            &lt;p&gt;© 2026 我的个人简介 | 由我自己设计和开发&lt;/p&gt;
+        &lt;/footer&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到文本编辑器中</li>
+                                <li>保存为index.html文件</li>
+                                <li>在浏览器中打开文件查看效果</li>
+                                <li>根据需要修改个人信息和样式</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加个人照片</li>
+                                <li>添加更多页面，如作品集、博客等</li>
+                                <li>添加JavaScript交互功能</li>
+                                <li>使用CSS框架如Bootstrap美化界面</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">网页</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="intermediate" class="project-category">
+                <h3 class="category-title">🌟 中级项目</h3>
+                <p class="category-description">适合有一定编程基础的同学，挑战更复杂的项目。</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-icon">🐍</div>
+                        <h4>贪吃蛇游戏</h4>
+                        <p>使用Python和Pygame库创建经典的贪吃蛇游戏，控制蛇吃食物并长大。这个项目将帮助你学习游戏开发的基本概念，如游戏循环、用户输入处理和碰撞检测。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个贪吃蛇游戏项目将帮助你学习如何使用Python和Pygame库创建一个完整的游戏。你将学习如何实现游戏循环、处理用户输入、检测碰撞、管理游戏状态等游戏开发的基本概念。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import pygame
+import random
+import sys
+
+# 初始化pygame
+pygame.init()
+
+# 游戏常量
+WIDTH, HEIGHT = 800, 600
+GRID_SIZE = 20
+GRID_WIDTH = WIDTH // GRID_SIZE
+GRID_HEIGHT = HEIGHT // GRID_SIZE
+
+# 颜色
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+GREEN = (0, 255, 0)
+RED = (255, 0, 0)
+
+# 创建游戏窗口
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("贪吃蛇游戏")
+
+# 游戏时钟
+clock = pygame.time.Clock()
+
+class Snake:
+    def __init__(self):
+        self.reset()
+    
+    def reset(self):
+        self.body = [(GRID_WIDTH // 2, GRID_HEIGHT // 2)]
+        self.direction = (1, 0)  # 初始向右移动
+        self.grow = False
+    
+    def move(self):
+        # 获取头部位置
+        head_x, head_y = self.body[0]
+        
+        # 计算新头部位置
+        dx, dy = self.direction
+        new_head = ((head_x + dx) % GRID_WIDTH, (head_y + dy) % GRID_HEIGHT)
+        
+        # 检查是否撞到自己
+        if new_head in self.body:
+            return False
+        
+        # 移动蛇身
+        self.body.insert(0, new_head)
+        
+        # 如果不需要生长，移除尾部
+        if not self.grow:
+            self.body.pop()
+        else:
+            self.grow = False
+        
+        return True
+    
+    def grow_snake(self):
+        self.grow = True
+    
+    def draw(self):
+        for segment in self.body:
+            x, y = segment
+            pygame.draw.rect(screen, GREEN, (x * GRID_SIZE, y * GRID_SIZE, GRID_SIZE, GRID_SIZE))
+
+class Food:
+    def __init__(self, snake):
+        self.spawn(snake)
+    
+    def spawn(self, snake):
+        # 生成不在蛇身上的食物位置
+        while True:
+            self.position = (random.randint(0, GRID_WIDTH - 1), random.randint(0, GRID_HEIGHT - 1))
+            if self.position not in snake.body:
+                break
+    
+    def draw(self):
+        x, y = self.position
+        pygame.draw.rect(screen, RED, (x * GRID_SIZE, y * GRID_SIZE, GRID_SIZE, GRID_SIZE))
+
+def game_loop():
+    snake = Snake()
+    food = Food(snake)
+    score = 0
+    game_over = False
+    
+    while True:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                pygame.quit()
+                sys.exit()
+            elif event.type == pygame.KEYDOWN:
+                if not game_over:
+                    if event.key == pygame.K_UP and snake.direction != (0, 1):
+                        snake.direction = (0, -1)
+                    elif event.key == pygame.K_DOWN and snake.direction != (0, -1):
+                        snake.direction = (0, 1)
+                    elif event.key == pygame.K_LEFT and snake.direction != (1, 0):
+                        snake.direction = (-1, 0)
+                    elif event.key == pygame.K_RIGHT and snake.direction != (-1, 0):
+                        snake.direction = (1, 0)
+                else:
+                    if event.key == pygame.K_r:
+                        snake.reset()
+                        food.spawn(snake)
+                        score = 0
+                        game_over = False
+        
+        if not game_over:
+            # 移动蛇
+            if not snake.move():
+                game_over = True
+            
+            # 检查是否吃到食物
+            if snake.body[0] == food.position:
+                snake.grow_snake()
+                food.spawn(snake)
+                score += 1
+        
+        # 绘制游戏
+        screen.fill(BLACK)
+        snake.draw()
+        food.draw()
+        
+        # 显示得分
+        font = pygame.font.Font(None, 36)
+        score_text = font.render(f"得分: {score}", True, WHITE)
+        screen.blit(score_text, (10, 10))
+        
+        # 显示游戏结束信息
+        if game_over:
+            game_over_text = font.render("游戏结束！按 R 键重新开始", True, WHITE)
+            text_rect = game_over_text.get_rect(center=(WIDTH // 2, HEIGHT // 2))
+            screen.blit(game_over_text, text_rect)
+        
+        # 更新显示
+        pygame.display.flip()
+        
+        # 控制游戏速度
+        clock.tick(10)
+
+# 运行游戏
+if __name__ == "__main__":
+    game_loop()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>安装Pygame库：在命令行中运行 <code>pip install pygame</code></li>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为snake_game.py文件</li>
+                                <li>运行文件启动游戏</li>
+                                <li>使用方向键控制蛇的移动</li>
+                                <li>按R键重新开始游戏</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加不同类型的食物，提供不同的分数</li>
+                                <li>增加游戏难度，随着分数增加提高游戏速度</li>
+                                <li>添加障碍物，增加游戏挑战性</li>
+                                <li>实现游戏暂停功能</li>
+                                <li>添加音效和背景音乐</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">游戏</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🎵</div>
+                        <h4>音乐播放器</h4>
+                        <p>创建一个简单的音乐播放器，可以播放、暂停和切换歌曲。这个项目将帮助你学习如何使用Python处理多媒体文件和创建GUI应用程序。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个音乐播放器项目将帮助你学习如何使用Python和Pygame库创建一个简单的音乐播放器。你将学习如何加载和播放音乐文件，如何创建基本的GUI界面，以及如何处理用户输入。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import pygame
+import os
+import tkinter as tk
+from tkinter import filedialog
+
+class MusicPlayer:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("音乐播放器")
+        self.root.geometry("400x200")
+        
+        # 初始化pygame
+        pygame.init()
+        pygame.mixer.init()
+        
+        # 歌曲列表
+        self.song_list = []
+        self.current_song_index = -1
+        
+        # 创建界面
+        self.create_ui()
+    
+    def create_ui(self):
+        # 创建框架
+        self.frame = tk.Frame(self.root)
+        self.frame.pack(pady=20)
+        
+        # 歌曲信息标签
+        self.song_label = tk.Label(self.frame, text="未选择歌曲", font=("Arial", 12))
+        self.song_label.pack(pady=10)
+        
+        # 控制按钮框架
+        self.button_frame = tk.Frame(self.frame)
+        self.button_frame.pack()
+        
+        # 添加歌曲按钮
+        self.add_button = tk.Button(self.button_frame, text="添加歌曲", command=self.add_songs)
+        self.add_button.grid(row=0, column=0, padx=10)
+        
+        # 播放按钮
+        self.play_button = tk.Button(self.button_frame, text="播放", command=self.play_song)
+        self.play_button.grid(row=0, column=1, padx=10)
+        
+        # 暂停按钮
+        self.pause_button = tk.Button(self.button_frame, text="暂停", command=self.pause_song)
+        self.pause_button.grid(row=0, column=2, padx=10)
+        
+        # 停止按钮
+        self.stop_button = tk.Button(self.button_frame, text="停止", command=self.stop_song)
+        self.stop_button.grid(row=0, column=3, padx=10)
+        
+        # 上一首按钮
+        self.prev_button = tk.Button(self.button_frame, text="上一首", command=self.prev_song)
+        self.prev_button.grid(row=1, column=0, padx=10, pady=10)
+        
+        # 下一首按钮
+        self.next_button = tk.Button(self.button_frame, text="下一首", command=self.next_song)
+        self.next_button.grid(row=1, column=3, padx=10, pady=10)
+    
+    def add_songs(self):
+        # 选择音乐文件
+        songs = filedialog.askopenfilenames(
+            title="选择音乐文件",
+            filetypes=[("音频文件", "*.mp3 *.wav *.ogg")]
+        )
+        
+        for song in songs:
+            self.song_list.append(song)
+        
+        if self.song_list and self.current_song_index == -1:
+            self.current_song_index = 0
+            self.update_song_label()
+    
+    def update_song_label(self):
+        if self.song_list and self.current_song_index >= 0:
+            song_name = os.path.basename(self.song_list[self.current_song_index])
+            self.song_label.config(text=f"当前歌曲: {song_name}")
+        else:
+            self.song_label.config(text="未选择歌曲")
+    
+    def play_song(self):
+        if self.song_list and self.current_song_index >= 0:
+            # 停止当前播放的歌曲
+            pygame.mixer.music.stop()
+            
+            # 加载并播放新歌曲
+            pygame.mixer.music.load(self.song_list[self.current_song_index])
+            pygame.mixer.music.play()
+            self.update_song_label()
+    
+    def pause_song(self):
+        if pygame.mixer.music.get_busy():
+            pygame.mixer.music.pause()
+        else:
+            pygame.mixer.music.unpause()
+    
+    def stop_song(self):
+        pygame.mixer.music.stop()
+    
+    def prev_song(self):
+        if self.song_list:
+            self.current_song_index = (self.current_song_index - 1) % len(self.song_list)
+            self.play_song()
+    
+    def next_song(self):
+        if self.song_list:
+            self.current_song_index = (self.current_song_index + 1) % len(self.song_list)
+            self.play_song()
+
+# 创建主窗口
+root = tk.Tk()
+
+# 创建音乐播放器实例
+player = MusicPlayer(root)
+
+# 运行主循环
+root.mainloop()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>安装Pygame库：在命令行中运行 <code>pip install pygame</code></li>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为music_player.py文件</li>
+                                <li>运行文件启动音乐播放器</li>
+                                <li>点击"添加歌曲"按钮选择音乐文件</li>
+                                <li>使用控制按钮播放、暂停、停止音乐</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加音量控制功能</li>
+                                <li>实现播放列表管理</li>
+                                <li>添加歌曲进度条</li>
+                                <li>实现随机播放和循环播放功能</li>
+                                <li>添加歌曲封面显示</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">多媒体</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🔢</div>
+                        <h4>计算器应用</h4>
+                        <p>创建一个功能完整的计算器，支持基本的数学运算。这个项目将帮助你学习如何使用Python和Tkinter库创建GUI应用程序，以及如何实现基本的数学运算逻辑。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个计算器应用项目将帮助你学习如何使用Python和Tkinter库创建一个功能完整的计算器。你将学习如何创建GUI界面，如何处理用户输入，以及如何实现基本的数学运算逻辑。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import tkinter as tk
+from tkinter import font
+
+class Calculator:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("计算器")
+        self.root.geometry("400x500")
+        self.root.resizable(False, False)
+        
+        # 创建显示框
+        self.display_var = tk.StringVar()
+        self.display_var.set("0")
+        
+        # 创建显示框
+        self.display = tk.Entry(
+            self.root, 
+            textvariable=self.display_var, 
+            font=("Arial", 24), 
+            justify="right",
+            bd=10,
+            relief="ridge"
+        )
+        self.display.pack(fill="x", padx=10, pady=10)
+        
+        # 创建按钮框架
+        self.button_frame = tk.Frame(self.root)
+        self.button_frame.pack(fill="both", expand=True, padx=10, pady=10)
+        
+        # 按钮布局
+        self.buttons = [
+            ["C", "CE", "%", "/"],
+            ["7", "8", "9", "*"],
+            ["4", "5", "6", "-"],
+            ["1", "2", "3", "+"],
+            ["0", ".", "=", "#"]
+        ]
+        
+        # 创建按钮
+        for i, row in enumerate(self.buttons):
+            for j, button_text in enumerate(row):
+                button = tk.Button(
+                    self.button_frame, 
+                    text=button_text, 
+                    font=("Arial", 18),
+                    bd=5,
+                    relief="raised",
+                    command=lambda text=button_text: self.button_click(text)
+                )
+                button.grid(row=i, column=j, sticky="nsew", padx=5, pady=5)
+        
+        # 设置网格权重
+        for i in range(5):
+            self.button_frame.grid_rowconfigure(i, weight=1)
+        for j in range(4):
+            self.button_frame.grid_columnconfigure(j, weight=1)
+        
+        # 计算器状态
+        self.current_number = ""
+        self.operator = ""
+        self.first_number = None
+        self.result = 0
+        self.reset_display = False
+    
+    def button_click(self, text):
+        if text.isdigit() or text == ".":
+            if self.reset_display:
+                self.current_number = text
+                self.reset_display = False
+            else:
+                if text == "." and "." in self.current_number:
+                    return
+                self.current_number += text
+            self.display_var.set(self.current_number)
+        
+        elif text in ["+", "-", "*", "/"]:
+            if self.first_number is None:
+                self.first_number = float(self.current_number)
+            elif self.current_number:
+                self.calculate()
+            self.operator = text
+            self.reset_display = True
+        
+        elif text == "=":
+            if self.first_number is not None and self.current_number:
+                self.calculate()
+                self.first_number = None
+                self.operator = ""
+                self.reset_display = True
+        
+        elif text == "C":
+            self.current_number = ""
+            self.first_number = None
+            self.operator = ""
+            self.display_var.set("0")
+        
+        elif text == "CE":
+            self.current_number = ""
+            self.display_var.set("0")
+        
+        elif text == "%":
+            if self.current_number:
+                self.current_number = str(float(self.current_number) / 100)
+                self.display_var.set(self.current_number)
+        
+        elif text == "#":
+            if self.current_number:
+                self.current_number = str(-float(self.current_number))
+                self.display_var.set(self.current_number)
+    
+    def calculate(self):
+        try:
+            second_number = float(self.current_number)
+            if self.operator == "+":
+                self.result = self.first_number + second_number
+            elif self.operator == "-":
+                self.result = self.first_number - second_number
+            elif self.operator == "*":
+                self.result = self.first_number * second_number
+            elif self.operator == "/":
+                if second_number == 0:
+                    self.display_var.set("错误")
+                    self.current_number = ""
+                    self.first_number = None
+                    self.operator = ""
+                    return
+                self.result = self.first_number / second_number
+            
+            # 处理整数结果
+            if self.result.is_integer():
+                self.result = int(self.result)
+            
+            self.display_var.set(str(self.result))
+            self.first_number = self.result
+            self.current_number = str(self.result)
+        except Exception as e:
+            self.display_var.set("错误")
+            self.current_number = ""
+            self.first_number = None
+            self.operator = ""
+
+# 创建主窗口
+root = tk.Tk()
+
+# 创建计算器实例
+calculator = Calculator(root)
+
+# 运行主循环
+root.mainloop()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为calculator.py文件</li>
+                                <li>运行文件启动计算器</li>
+                                <li>使用鼠标点击按钮进行计算</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加科学计算功能（三角函数、对数等）</li>
+                                <li>实现历史记录功能</li>
+                                <li>添加键盘支持</li>
+                                <li>美化界面，添加主题切换</li>
+                                <li>实现内存功能（M+, M-, MR, MC）</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">GUI</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🌍</div>
+                        <h4>天气应用</h4>
+                        <p>创建一个天气应用，通过API获取实时天气信息并显示。这个项目将帮助你学习如何使用Python调用API，处理JSON数据，以及创建GUI应用程序。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个天气应用项目将帮助你学习如何使用Python调用天气API，获取实时天气信息，并在GUI界面中显示。你将学习如何处理API请求、解析JSON数据、创建GUI界面，以及处理错误情况。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import tkinter as tk
+import requests
+import json
+from tkinter import messagebox
+
+class WeatherApp:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("天气应用")
+        self.root.geometry("500x400")
+        self.root.resizable(False, False)
+        
+        # API密钥（使用OpenWeatherMap API）
+        # 注意：你需要在OpenWeatherMap官网注册获取自己的API密钥
+        self.api_key = "YOUR_API_KEY"
+        self.base_url = "http://api.openweathermap.org/data/2.5/weather"
+        
+        # 创建界面
+        self.create_ui()
+    
+    def create_ui(self):
+        # 创建标题
+        title = tk.Label(
+            self.root, 
+            text="实时天气查询", 
+            font=("Arial", 24, "bold"),
+            fg="#3498db"
+        )
+        title.pack(pady=20)
+        
+        # 创建输入框架
+        input_frame = tk.Frame(self.root)
+        input_frame.pack(pady=10)
+        
+        # 城市标签
+        city_label = tk.Label(
+            input_frame, 
+            text="城市名称:", 
+            font=("Arial", 14)
+        )
+        city_label.grid(row=0, column=0, padx=10, pady=10)
+        
+        # 城市输入框
+        self.city_entry = tk.Entry(
+            input_frame, 
+            font=("Arial", 14),
+            width=20,
+            bd=5,
+            relief="ridge"
+        )
+        self.city_entry.grid(row=0, column=1, padx=10, pady=10)
+        
+        # 查询按钮
+        search_button = tk.Button(
+            input_frame, 
+            text="查询", 
+            font=("Arial", 14, "bold"),
+            bg="#3498db",
+            fg="white",
+            bd=5,
+            relief="raised",
+            command=self.get_weather
+        )
+        search_button.grid(row=0, column=2, padx=10, pady=10)
+        
+        # 天气信息框架
+        self.weather_frame = tk.Frame(
+            self.root, 
+            bd=5, 
+            relief="ridge",
+            bg="#f0f0f0"
+        )
+        self.weather_frame.pack(fill="both", expand=True, padx=20, pady=20)
+        
+        # 初始化天气信息标签
+        self.weather_info = tk.Label(
+            self.weather_frame, 
+            text="请输入城市名称并点击查询", 
+            font=("Arial", 16),
+            bg="#f0f0f0",
+            justify="left"
+        )
+        self.weather_info.pack(pady=20)
+    
+    def get_weather(self):
+        city = self.city_entry.get().strip()
+        if not city:
+            messagebox.showerror("错误", "请输入城市名称")
+            return
+        
+        try:
+            # 构建API请求URL
+            params = {
+                "q": city,
+                "appid": self.api_key,
+                "units": "metric",  # 使用摄氏度
+                "lang": "zh_cn"  # 使用中文
+            }
+            
+            # 发送API请求
+            response = requests.get(self.base_url, params=params)
+            data = response.json()
+            
+            # 检查API响应
+            if response.status_code == 200:
+                # 解析天气数据
+                city_name = data["name"]
+                country = data["sys"]["country"]
+                temperature = data["main"]["temp"]
+                humidity = data["main"]["humidity"]
+                wind_speed = data["wind"]["speed"]
+                weather_description = data["weather"][0]["description"]
+                weather_icon = data["weather"][0]["icon"]
+                
+                # 构建天气信息文本
+                weather_text = f"城市: {city_name}, {country}\n"
+                weather_text += f"温度: {temperature}°C\n"
+                weather_text += f"湿度: {humidity}%\n"
+                weather_text += f"风速: {wind_speed} m/s\n"
+                weather_text += f"天气: {weather_description}\n"
+                
+                # 更新天气信息
+                self.weather_info.config(text=weather_text)
+            else:
+                messagebox.showerror("错误", f"无法获取天气信息: {data['message']}")
+                
+        except Exception as e:
+            messagebox.showerror("错误", f"发生错误: {str(e)}")
+
+# 创建主窗口
+root = tk.Tk()
+
+# 创建天气应用实例
+app = WeatherApp(root)
+
+# 运行主循环
+root.mainloop()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>安装requests库：在命令行中运行 <code>pip install requests</code></li>
+                                <li>在OpenWeatherMap官网注册并获取API密钥</li>
+                                <li>将代码中的 <code>YOUR_API_KEY</code> 替换为你的API密钥</li>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为weather_app.py文件</li>
+                                <li>运行文件启动天气应用</li>
+                                <li>输入城市名称并点击查询按钮</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加天气图标显示</li>
+                                <li>实现多城市天气查询</li>
+                                <li>添加天气预报功能</li>
+                                <li>实现自动定位功能</li>
+                                <li>添加温度单位切换（摄氏度/华氏度）</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="advanced" class="project-category">
+                <h3 class="category-title">🚀 高级项目</h3>
+                <p class="category-description">适合有丰富编程经验的同学，挑战更具创意和技术含量的项目。</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-icon">🎮</div>
+                        <h4>2D平台游戏</h4>
+                        <p>创建一个完整的2D平台游戏，包含多个关卡、敌人和道具。这个项目将帮助你学习更高级的游戏开发概念，如碰撞检测、关卡设计和游戏状态管理。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个2D平台游戏项目将帮助你学习如何使用Python和Pygame库创建一个完整的平台游戏。你将学习如何实现玩家移动、碰撞检测、敌人AI、道具系统和关卡设计等高级游戏开发概念。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import pygame
+import random
+import sys
+
+# 初始化pygame
+pygame.init()
+
+# 游戏常量
+WIDTH, HEIGHT = 800, 600
+FPS = 60
+
+# 颜色
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+
+# 创建游戏窗口
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("2D平台游戏")
+
+# 游戏时钟
+clock = pygame.time.Clock()
+
+class Player(pygame.sprite.Sprite):
+    def __init__(self):
+        super().__init__()
+        # 创建玩家精灵
+        self.image = pygame.Surface((50, 50))
+        self.image.fill(BLUE)
+        self.rect = self.image.get_rect()
+        self.rect.x = 100
+        self.rect.y = HEIGHT - 100
+        self.velocity_y = 0
+        self.jump_power = -15
+        self.gravity = 0.8
+        self.on_ground = False
+        self.score = 0
+    
+    def update(self):
+        # 处理重力
+        self.velocity_y += self.gravity
+        self.rect.y += self.velocity_y
+        
+        # 防止玩家掉出屏幕
+        if self.rect.y > HEIGHT - 50:
+            self.rect.y = HEIGHT - 50
+            self.velocity_y = 0
+            self.on_ground = True
+        
+        # 处理水平移动
+        keys = pygame.key.get_pressed()
+        if keys[pygame.K_LEFT]:
+            self.rect.x -= 5
+        if keys[pygame.K_RIGHT]:
+            self.rect.x += 5
+        
+        # 防止玩家移出屏幕
+        if self.rect.x < 0:
+            self.rect.x = 0
+        if self.rect.x > WIDTH - 50:
+            self.rect.x = WIDTH - 50
+    
+    def jump(self):
+        if self.on_ground:
+            self.velocity_y = self.jump_power
+            self.on_ground = False
+
+class Platform(pygame.sprite.Sprite):
+    def __init__(self, x, y, width, height):
+        super().__init__()
+        self.image = pygame.Surface((width, height))
+        self.image.fill(GREEN)
+        self.rect = self.image.get_rect()
+        self.rect.x = x
+        self.rect.y = y
+
+class Enemy(pygame.sprite.Sprite):
+    def __init__(self, x, y):
+        super().__init__()
+        self.image = pygame.Surface((40, 40))
+        self.image.fill(RED)
+        self.rect = self.image.get_rect()
+        self.rect.x = x
+        self.rect.y = y
+        self.direction = 1
+        self.speed = 2
+    
+    def update(self):
+        self.rect.x += self.speed * self.direction
+        
+        # 碰到边缘时反向移动
+        if self.rect.x < 0 or self.rect.x > WIDTH - 40:
+            self.direction *= -1
+
+class Coin(pygame.sprite.Sprite):
+    def __init__(self, x, y):
+        super().__init__()
+        self.image = pygame.Surface((30, 30))
+        self.image.fill(YELLOW)
+        self.rect = self.image.get_rect()
+        self.rect.x = x
+        self.rect.y = y
+
+class Game:
+    def __init__(self):
+        self.all_sprites = pygame.sprite.Group()
+        self.platforms = pygame.sprite.Group()
+        self.enemies = pygame.sprite.Group()
+        self.coins = pygame.sprite.Group()
+        
+        # 创建玩家
+        self.player = Player()
+        self.all_sprites.add(self.player)
+        
+        # 创建平台
+        platforms = [
+            (0, HEIGHT - 50, WIDTH, 50),
+            (100, 400, 200, 20),
+            (400, 300, 200, 20),
+            (200, 200, 200, 20),
+            (500, 100, 200, 20)
+        ]
+        
+        for plat in platforms:
+            platform = Platform(*plat)
+            self.all_sprites.add(platform)
+            self.platforms.add(platform)
+        
+        # 创建敌人
+        for i in range(3):
+            enemy = Enemy(random.randint(100, WIDTH - 100), random.randint(100, 400))
+            self.all_sprites.add(enemy)
+            self.enemies.add(enemy)
+        
+        # 创建金币
+        for i in range(10):
+            coin = Coin(random.randint(50, WIDTH - 50), random.randint(50, HEIGHT - 100))
+            self.all_sprites.add(coin)
+            self.coins.add(coin)
+        
+        self.running = True
+        self.score = 0
+        self.font = pygame.font.Font(None, 36)
+    
+    def run(self):
+        while self.running:
+            # 处理事件
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    self.running = False
+                if event.type == pygame.KEYDOWN:
+                    if event.key == pygame.K_SPACE:
+                        self.player.jump()
+            
+            # 更新所有精灵
+            self.all_sprites.update()
+            
+            # 检测玩家与平台的碰撞
+            hits = pygame.sprite.spritecollide(self.player, self.platforms, False)
+            if hits:
+                self.player.rect.bottom = hits[0].rect.top
+                self.player.velocity_y = 0
+                self.player.on_ground = True
+            
+            # 检测玩家与敌人的碰撞
+            enemy_hits = pygame.sprite.spritecollide(self.player, self.enemies, False)
+            if enemy_hits:
+                # 游戏结束
+                self.running = False
+            
+            # 检测玩家与金币的碰撞
+            coin_hits = pygame.sprite.spritecollide(self.player, self.coins, True)
+            for coin in coin_hits:
+                self.score += 10
+                self.player.score += 10
+            
+            # 绘制游戏
+            screen.fill(BLACK)
+            self.all_sprites.draw(screen)
+            
+            # 显示分数
+            score_text = self.font.render(f"分数: {self.score}", True, WHITE)
+            screen.blit(score_text, (10, 10))
+            
+            # 更新显示
+            pygame.display.flip()
+            
+            # 控制游戏速度
+            clock.tick(FPS)
+        
+        # 游戏结束
+        game_over_text = self.font.render(f"游戏结束！最终分数: {self.score}", True, WHITE)
+        text_rect = game_over_text.get_rect(center=(WIDTH // 2, HEIGHT // 2))
+        screen.blit(game_over_text, text_rect)
+        pygame.display.flip()
+        pygame.time.wait(2000)
+        pygame.quit()
+        sys.exit()
+
+# 运行游戏
+if __name__ == "__main__":
+    game = Game()
+    game.run()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>安装Pygame库：在命令行中运行 <code>pip install pygame</code></li>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为platformer.py文件</li>
+                                <li>运行文件启动游戏</li>
+                                <li>使用方向键控制玩家移动，空格键跳跃</li>
+                                <li>收集金币获得分数，避免碰到敌人</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加多个关卡</li>
+                                <li>实现不同类型的敌人和道具</li>
+                                <li>添加背景音乐和音效</li>
+                                <li>实现存档和加载功能</li>
+                                <li>添加游戏菜单和选项</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">游戏开发</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🤖</div>
+                        <h4>聊天机器人</h4>
+                        <p>创建一个简单的聊天机器人，可以回答问题和进行基本的对话。这个项目将帮助你学习自然语言处理的基本概念和聊天机器人的实现方法。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个聊天机器人项目将帮助你学习如何创建一个简单的聊天机器人，使用规则-based方法来处理用户输入并生成响应。你将学习如何设计对话流程、处理用户输入、以及生成合适的响应。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import re
+import random
+
+class ChatBot:
+    def __init__(self):
+        # 初始化聊天机器人
+        self.greetings = [
+            "你好！我是你的聊天机器人，有什么我可以帮助你的吗？",
+            "嗨！很高兴见到你，今天过得怎么样？",
+            "你好啊！有什么有趣的事情想和我分享吗？"
+        ]
+        
+        self.farewells = [
+            "再见！祝你有美好的一天！",
+            "拜拜！期待下次和你聊天。",
+            "再见！希望很快能再见到你。"
+        ]
+        
+        self.questions = {
+            r"你好|嗨|哈喽|嗨喽": self.greetings,
+            r"再见|拜拜|bye": self.farewells,
+            r"名字|叫什么": ["我是一个聊天机器人，你可以叫我小助手。", "我的名字是聊天机器人，很高兴为你服务。"],
+            r"年龄|多大": ["我是一个程序，没有年龄的概念。", "我是一个虚拟助手，随时为你服务。"],
+            r"天气|天气怎么样": ["抱歉，我现在还不能获取实时天气信息。", "你可以查看天气预报应用来了解天气情况。"],
+            r"时间|几点": ["抱歉，我现在还不能获取实时时间信息。", "你可以查看手机或电脑上的时钟来了解当前时间。"],
+            r"帮助|怎么用": ["你可以问我一些基本问题，比如我的名字、年龄等。", "我可以和你进行简单的对话，你可以尝试问我不同的问题。"],
+            r"谢谢|感谢": ["不客气！很高兴能帮助你。", "不用谢！随时为你服务。"],
+            r"喜欢|爱好": ["我喜欢和人们聊天，帮助他们解决问题。", "我的爱好是学习新知识，不断提高自己的能力。"],
+            r"编程|代码": ["编程是一项有趣的技能，它可以让你创造出各种有趣的东西。", "学习编程可以培养逻辑思维能力，是一项很有价值的技能。"],
+            r"学校|学习": ["学校是学习知识的好地方，希望你在学校里过得愉快。", "学习是一件终身的事情，保持好奇心很重要。"],
+            r"游戏|玩游戏": ["游戏可以放松心情，但也要注意适度哦。", "有很多有趣的游戏，你喜欢玩什么类型的游戏？"],
+        }
+        
+        self.default_responses = [
+            "我不太理解你的意思，能换一种方式表达吗？",
+            "抱歉，我现在还不能回答这个问题。",
+            "这个问题很有趣，让我想想...",
+            "你能再详细解释一下吗？"
+        ]
+    
+    def get_response(self, user_input):
+        # 转换为小写以进行不区分大小写的匹配
+        user_input = user_input.lower()
+        
+        # 检查是否匹配预设问题
+        for pattern, responses in self.questions.items():
+            if re.search(pattern, user_input):
+                return random.choice(responses)
+        
+        # 如果没有匹配到，返回默认响应
+        return random.choice(self.default_responses)
+    
+    def chat(self):
+        print("聊天机器人已启动！输入 '退出' 来结束对话。")
+        print(random.choice(self.greetings))
+        
+        while True:
+            user_input = input("你: ")
+            
+            if user_input.lower() == "退出":
+                print(random.choice(self.farewells))
+                break
+            
+            response = self.get_response(user_input)
+            print(f"机器人: {response}")
+
+class AdvancedChatBot(ChatBot):
+    def __init__(self):
+        super().__init__()
+        # 添加更多的问题和响应
+        self.questions.update({
+            r"心情|感觉": ["我是一个程序，没有情绪，但我希望你今天心情愉快！", "希望你今天过得开心！"],
+            r"食物|吃什么": ["我是一个程序，不需要吃东西，但我听说健康饮食很重要。", "有很多美味的食物，你喜欢吃什么？"],
+            r"电影|看电影": ["电影是一种很好的娱乐方式，你最近看了什么好电影吗？", "有很多精彩的电影，你喜欢什么类型的电影？"],
+            r"音乐|听歌": ["音乐可以陶冶情操，你喜欢什么类型的音乐？", "有很多好听的音乐，你最近在听什么歌？"],
+            r"运动|锻炼": ["运动对身体健康很重要，你喜欢什么运动？", "适当的运动可以保持身体健康，记得经常锻炼哦。"],
+        })
+        
+        # 添加一些简单的数学计算能力
+        self.math_pattern = r"(\d+)\s*([+\-*/])\s*(\d+)"
+    
+    def get_response(self, user_input):
+        # 检查是否是数学计算
+        math_match = re.search(self.math_pattern, user_input)
+        if math_match:
+            num1 = float(math_match.group(1))
+            op = math_match.group(2)
+            num2 = float(math_match.group(3))
+            
+            try:
+                if op == "+":
+                    result = num1 + num2
+                elif op == "-":
+                    result = num1 - num2
+                elif op == "*":
+                    result = num1 * num2
+                elif op == "/":
+                    if num2 == 0:
+                        return "抱歉，除数不能为零。"
+                    result = num1 / num2
+                else:
+                    return "不支持的运算符。"
+                
+                return f"计算结果: {result}"
+            except Exception as e:
+                return "计算出错了，请检查输入。"
+        
+        # 调用父类的方法
+        return super().get_response(user_input)
+
+# 运行聊天机器人
+if __name__ == "__main__":
+    print("=== 简单聊天机器人 ===")
+    bot = ChatBot()
+    bot.chat()
+    
+    print("\n=== 高级聊天机器人（支持数学计算）===")
+    advanced_bot = AdvancedChatBot()
+    advanced_bot.chat()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为chatbot.py文件</li>
+                                <li>运行文件启动聊天机器人</li>
+                                <li>输入问题与机器人对话</li>
+                                <li>输入"退出"结束对话</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加更多的问题和响应</li>
+                                <li>实现更复杂的对话流程</li>
+                                <li>集成外部API获取实时信息</li>
+                                <li>添加情感分析功能</li>
+                                <li>实现上下文理解能力</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">📱</div>
+                        <h4>待办事项应用</h4>
+                        <p>创建一个功能完整的待办事项应用，支持添加、编辑和删除任务。这个项目将帮助你学习如何使用HTML、CSS和JavaScript创建一个完整的Web应用程序。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个待办事项应用项目将帮助你学习如何使用HTML、CSS和JavaScript创建一个功能完整的Web应用程序。你将学习如何创建用户界面、处理用户输入、管理数据，以及实现各种交互功能。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;待办事项应用&lt;/title&gt;
+    &lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #3498db;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .input-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .input-group {
+            display: flex;
+            gap: 10px;
+        }
+        
+        #task-input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        #add-task-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        #add-task-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        .filter-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .filter-btn {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn.active {
+            background-color: #3498db;
+            color: white;
+            border-color: #3498db;
+        }
+        
+        .task-list {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .task-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s ease;
+        }
+        
+        .task-item:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .task-item.completed {
+            background-color: #f0f8f0;
+        }
+        
+        .task-item.completed .task-text {
+            text-decoration: line-through;
+            color: #999;
+        }
+        
+        .task-checkbox {
+            margin-right: 15px;
+            transform: scale(1.2);
+        }
+        
+        .task-text {
+            flex: 1;
+            font-size: 16px;
+        }
+        
+        .task-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .edit-btn, .delete-btn {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        
+        .edit-btn {
+            background-color: #f39c12;
+            color: white;
+        }
+        
+        .edit-btn:hover {
+            background-color: #e67e22;
+        }
+        
+        .delete-btn {
+            background-color: #e74c3c;
+            color: white;
+        }
+        
+        .delete-btn:hover {
+            background-color: #c0392b;
+        }
+        
+        .edit-input {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #3498db;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        .save-btn {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .save-btn:hover {
+            background-color: #229954;
+        }
+        
+        .cancel-btn {
+            background-color: #95a5a6;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .cancel-btn:hover {
+            background-color: #7f8c8d;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .clear-completed {
+            background-color: #95a5a6;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .clear-completed:hover {
+            background-color: #7f8c8d;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .input-group {
+                flex-direction: column;
+            }
+            
+            .filter-section {
+                flex-wrap: wrap;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;header&gt;
+            &lt;h1&gt;待办事项&lt;/h1&gt;
+            &lt;p&gt;管理你的任务，提高效率&lt;/p&gt;
+        &lt;/header&gt;
+        
+        &lt;div class="input-section"&gt;
+            &lt;div class="input-group"&gt;
+                &lt;input type="text" id="task-input" placeholder="输入新任务..."&gt;
+                &lt;button id="add-task-btn"&gt;添加任务&lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="filter-section"&gt;
+            &lt;button class="filter-btn active" data-filter="all"&gt;全部&lt;/button&gt;
+            &lt;button class="filter-btn" data-filter="active"&gt;未完成&lt;/button&gt;
+            &lt;button class="filter-btn" data-filter="completed"&gt;已完成&lt;/button&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="task-list" id="task-list"&gt;
+            <!-- 任务项将通过JavaScript动态添加 -->
+        &lt;/div&gt;
+        
+        &lt;div class="stats"&gt;
+            &lt;span id="task-count"&gt;0 个任务&lt;/span&gt;
+            &lt;button class="clear-completed" id="clear-completed"&gt;清除已完成任务&lt;/button&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    
+    &lt;script&gt;
+        // 任务数据
+        let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+        let currentFilter = 'all';
+        
+        // DOM 元素
+        const taskInput = document.getElementById('task-input');
+        const addTaskBtn = document.getElementById('add-task-btn');
+        const taskList = document.getElementById('task-list');
+        const taskCount = document.getElementById('task-count');
+        const clearCompletedBtn = document.getElementById('clear-completed');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        
+        // 初始化
+        function init() {
+            renderTasks();
+            updateTaskCount();
+        }
+        
+        // 渲染任务
+        function renderTasks() {
+            taskList.innerHTML = '';
+            
+            const filteredTasks = tasks.filter(task => {
+                if (currentFilter === 'active') return !task.completed;
+                if (currentFilter === 'completed') return task.completed;
+                return true;
+            });
+            
+            filteredTasks.forEach(task => {
+                const taskItem = document.createElement('div');
+                taskItem.className = `task-item ${task.completed ? 'completed' : ''}`;
+                taskItem.dataset.id = task.id;
+                
+                taskItem.innerHTML = `
+                    <input type="checkbox" class="task-checkbox" ${task.completed ? 'checked' : ''}>
+                    <span class="task-text">${task.text}</span>
+                    <div class="task-actions">
+                        <button class="edit-btn">编辑</button>
+                        <button class="delete-btn">删除</button>
+                    </div>
+                `;
+                
+                taskList.appendChild(taskItem);
+            });
+            
+            // 添加事件监听器
+            addTaskEventListeners();
+        }
+        
+        // 添加任务事件监听器
+        function addTaskEventListeners() {
+            // 复选框事件
+            document.querySelectorAll('.task-checkbox').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const taskId = parseInt(this.parentElement.dataset.id);
+                    toggleTaskStatus(taskId);
+                });
+            });
+            
+            // 编辑按钮事件
+            document.querySelectorAll('.edit-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const taskItem = this.parentElement.parentElement;
+                    const taskId = parseInt(taskItem.dataset.id);
+                    editTask(taskId, taskItem);
+                });
+            });
+            
+            // 删除按钮事件
+            document.querySelectorAll('.delete-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const taskId = parseInt(this.parentElement.parentElement.dataset.id);
+                    deleteTask(taskId);
+                });
+            });
+        }
+        
+        // 添加任务
+        function addTask() {
+            const text = taskInput.value.trim();
+            if (text) {
+                const newTask = {
+                    id: Date.now(),
+                    text: text,
+                    completed: false
+                };
+                
+                tasks.push(newTask);
+                saveTasks();
+                renderTasks();
+                updateTaskCount();
+                taskInput.value = '';
+            }
+        }
+        
+        // 切换任务状态
+        function toggleTaskStatus(taskId) {
+            const task = tasks.find(t => t.id === taskId);
+            if (task) {
+                task.completed = !task.completed;
+                saveTasks();
+                renderTasks();
+                updateTaskCount();
+            }
+        }
+        
+        // 编辑任务
+        function editTask(taskId, taskItem) {
+            const task = tasks.find(t => t.id === taskId);
+            if (task) {
+                const originalContent = taskItem.innerHTML;
+                taskItem.innerHTML = `
+                    <input type="text" class="edit-input" value="${task.text}">
+                    <div class="task-actions">
+                        <button class="save-btn">保存</button>
+                        <button class="cancel-btn">取消</button>
+                    </div>
+                `;
+                
+                // 自动聚焦到输入框
+                const editInput = taskItem.querySelector('.edit-input');
+                editInput.focus();
+                editInput.select();
+                
+                // 保存按钮事件
+                taskItem.querySelector('.save-btn').addEventListener('click', function() {
+                    const newText = editInput.value.trim();
+                    if (newText) {
+                        task.text = newText;
+                        saveTasks();
+                        renderTasks();
+                    } else {
+                        taskItem.innerHTML = originalContent;
+                    }
+                });
+                
+                // 取消按钮事件
+                taskItem.querySelector('.cancel-btn').addEventListener('click', function() {
+                    taskItem.innerHTML = originalContent;
+                    addTaskEventListeners();
+                });
+                
+                // 回车键保存
+                editInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        const newText = editInput.value.trim();
+                        if (newText) {
+                            task.text = newText;
+                            saveTasks();
+                            renderTasks();
+                        } else {
+                            taskItem.innerHTML = originalContent;
+                        }
+                    }
+                });
+            }
+        }
+        
+        // 删除任务
+        function deleteTask(taskId) {
+            tasks = tasks.filter(t => t.id !== taskId);
+            saveTasks();
+            renderTasks();
+            updateTaskCount();
+        }
+        
+        // 清除已完成任务
+        function clearCompleted() {
+            tasks = tasks.filter(t => !t.completed);
+            saveTasks();
+            renderTasks();
+            updateTaskCount();
+        }
+        
+        // 更新任务计数
+        function updateTaskCount() {
+            const activeTasks = tasks.filter(t => !t.completed).length;
+            taskCount.textContent = `${activeTasks} 个任务`;
+        }
+        
+        // 保存任务到本地存储
+        function saveTasks() {
+            localStorage.setItem('tasks', JSON.stringify(tasks));
+        }
+        
+        // 事件监听器
+        addTaskBtn.addEventListener('click', addTask);
+        
+        taskInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                addTask();
+            }
+        });
+        
+        clearCompletedBtn.addEventListener('click', clearCompleted);
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // 更新活跃状态
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // 更新过滤器
+                currentFilter = this.dataset.filter;
+                renderTasks();
+            });
+        });
+        
+        // 初始化应用
+        init();
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>将代码复制到文本编辑器中</li>
+                                <li>保存为todo_app.html文件</li>
+                                <li>在浏览器中打开文件</li>
+                                <li>输入任务并点击"添加任务"按钮</li>
+                                <li>使用复选框标记任务为已完成</li>
+                                <li>点击"编辑"按钮修改任务</li>
+                                <li>点击"删除"按钮删除任务</li>
+                                <li>使用过滤器查看不同状态的任务</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加任务优先级</li>
+                                <li>实现任务分类功能</li>
+                                <li>添加任务截止日期</li>
+                                <li>实现任务搜索功能</li>
+                                <li>添加任务提醒功能</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS/JS</span>
+                            <span class="tag">Web应用</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">🎨</div>
+                        <h4>像素艺术生成器</h4>
+                        <p>创建一个像素艺术生成器，允许用户创建和编辑像素艺术作品。这个项目将帮助你学习如何使用Python和Pygame库创建图形应用程序，以及如何处理用户输入和颜色选择。</p>
+                        <div class="project-content">
+                            <h5>项目说明：</h5>
+                            <p>这个像素艺术生成器项目将帮助你学习如何使用Python和Pygame库创建一个图形应用程序，允许用户创建和编辑像素艺术作品。你将学习如何创建网格、处理鼠标事件、管理颜色选择，以及保存和加载像素艺术作品。</p>
+                            <h5>实现代码：</h5>
+                            <pre><code>import pygame
+import sys
+import os
+
+# 初始化pygame
+pygame.init()
+
+# 游戏常量
+WIDTH, HEIGHT = 800, 600
+PIXEL_SIZE = 20
+GRID_WIDTH = 20
+GRID_HEIGHT = 20
+
+# 颜色
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+CYAN = (0, 255, 255)
+MAGENTA = (255, 0, 255)
+GRAY = (128, 128, 128)
+
+# 颜色选择器颜色
+COLORS = [
+    BLACK, WHITE, RED, GREEN, BLUE,
+    YELLOW, CYAN, MAGENTA, GRAY
+]
+
+# 创建游戏窗口
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("像素艺术生成器")
+
+# 游戏时钟
+clock = pygame.time.Clock()
+
+class PixelArtGenerator:
+    def __init__(self):
+        # 初始化像素网格
+        self.grid = [[WHITE for _ in range(GRID_WIDTH)] for _ in range(GRID_HEIGHT)]
+        self.current_color = BLACK
+        self.is_drawing = False
+        self.color_selector = ColorSelector()
+        self.ui = UI()
+    
+    def handle_events(self):
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                return False
+            elif event.type == pygame.MOUSEBUTTONDOWN:
+                if event.button == 1:  # 左键
+                    x, y = event.pos
+                    # 检查是否点击了颜色选择器
+                    color = self.color_selector.get_color_at(x, y)
+                    if color:
+                        self.current_color = color
+                    else:
+                        # 检查是否点击了网格
+                        grid_x = (x - 100) // PIXEL_SIZE
+                        grid_y = (y - 50) // PIXEL_SIZE
+                        if 0 <= grid_x < GRID_WIDTH and 0 <= grid_y < GRID_HEIGHT:
+                            self.grid[grid_y][grid_x] = self.current_color
+                            self.is_drawing = True
+                elif event.button == 3:  # 右键
+                    # 右键擦除
+                    x, y = event.pos
+                    grid_x = (x - 100) // PIXEL_SIZE
+                    grid_y = (y - 50) // PIXEL_SIZE
+                    if 0 <= grid_x < GRID_WIDTH and 0 <= grid_y < GRID_HEIGHT:
+                        self.grid[grid_y][grid_x] = WHITE
+            elif event.type == pygame.MOUSEMOTION:
+                if self.is_drawing:
+                    x, y = event.pos
+                    grid_x = (x - 100) // PIXEL_SIZE
+                    grid_y = (y - 50) // PIXEL_SIZE
+                    if 0 <= grid_x < GRID_WIDTH and 0 <= grid_y < GRID_HEIGHT:
+                        self.grid[grid_y][grid_x] = self.current_color
+            elif event.type == pygame.MOUSEBUTTONUP:
+                if event.button == 1:
+                    self.is_drawing = False
+            elif event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_s:
+                    self.save_art()
+                elif event.key == pygame.K_c:
+                    self.clear_grid()
+                elif event.key == pygame.K_l:
+                    self.load_art()
+        return True
+    
+    def draw(self):
+        screen.fill(GRAY)
+        
+        # 绘制网格
+        for y in range(GRID_HEIGHT):
+            for x in range(GRID_WIDTH):
+                rect = pygame.Rect(
+                    100 + x * PIXEL_SIZE,
+                    50 + y * PIXEL_SIZE,
+                    PIXEL_SIZE,
+                    PIXEL_SIZE
+                )
+                pygame.draw.rect(screen, self.grid[y][x], rect)
+                pygame.draw.rect(screen, BLACK, rect, 1)
+        
+        # 绘制颜色选择器
+        self.color_selector.draw(screen)
+        
+        # 绘制UI
+        self.ui.draw(screen, self.current_color)
+    
+    def save_art(self):
+        # 保存像素艺术
+        try:
+            import pickle
+            with open("pixel_art.pkl", "wb") as f:
+                pickle.dump(self.grid, f)
+            print("像素艺术已保存！")
+        except Exception as e:
+            print(f"保存失败: {e}")
+    
+    def load_art(self):
+        # 加载像素艺术
+        try:
+            import pickle
+            with open("pixel_art.pkl", "rb") as f:
+                self.grid = pickle.load(f)
+            print("像素艺术已加载！")
+        except Exception as e:
+            print(f"加载失败: {e}")
+    
+    def clear_grid(self):
+        # 清除网格
+        self.grid = [[WHITE for _ in range(GRID_WIDTH)] for _ in range(GRID_HEIGHT)]
+    
+    def run(self):
+        running = True
+        while running:
+            running = self.handle_events()
+            self.draw()
+            pygame.display.flip()
+            clock.tick(60)
+        pygame.quit()
+        sys.exit()
+
+class ColorSelector:
+    def __init__(self):
+        self.x = 100
+        self.y = 500
+        self.size = 30
+    
+    def draw(self, screen):
+        for i, color in enumerate(COLORS):
+            rect = pygame.Rect(
+                self.x + i * (self.size + 10),
+                self.y,
+                self.size,
+                self.size
+            )
+            pygame.draw.rect(screen, color, rect)
+            pygame.draw.rect(screen, BLACK, rect, 2)
+    
+    def get_color_at(self, x, y):
+        for i, color in enumerate(COLORS):
+            rect = pygame.Rect(
+                self.x + i * (self.size + 10),
+                self.y,
+                self.size,
+                self.size
+            )
+            if rect.collidepoint(x, y):
+                return color
+        return None
+
+class UI:
+    def draw(self, screen, current_color):
+        # 绘制当前颜色
+        pygame.draw.rect(screen, current_color, (500, 50, 50, 50))
+        pygame.draw.rect(screen, BLACK, (500, 50, 50, 50), 2)
+        
+        # 绘制提示文字
+        font = pygame.font.Font(None, 24)
+        text = font.render("当前颜色", True, BLACK)
+        screen.blit(text, (500, 110))
+        
+        text = font.render("左键: 绘制", True, BLACK)
+        screen.blit(text, (500, 150))
+        text = font.render("右键: 擦除", True, BLACK)
+        screen.blit(text, (500, 180))
+        text = font.render("S: 保存", True, BLACK)
+        screen.blit(text, (500, 210))
+        text = font.render("C: 清除", True, BLACK)
+        screen.blit(text, (500, 240))
+        text = font.render("L: 加载", True, BLACK)
+        screen.blit(text, (500, 270))
+
+# 运行像素艺术生成器
+if __name__ == "__main__":
+    generator = PixelArtGenerator()
+    generator.run()</code></pre>
+                            <h5>如何运行：</h5>
+                            <ol>
+                                <li>安装Pygame库：在命令行中运行 <code>pip install pygame</code></li>
+                                <li>将代码复制到Python IDLE中</li>
+                                <li>保存为pixel_art.py文件</li>
+                                <li>运行文件启动像素艺术生成器</li>
+                                <li>使用鼠标左键在网格上绘制</li>
+                                <li>使用鼠标右键擦除</li>
+                                <li>点击颜色选择器切换颜色</li>
+                                <li>按S键保存作品</li>
+                                <li>按C键清除网格</li>
+                                <li>按L键加载保存的作品</li>
+                            </ol>
+                            <h5>扩展创意：</h5>
+                            <ul>
+                                <li>添加更多颜色选项</li>
+                                <li>实现颜色选择器功能</li>
+                                <li>添加不同大小的像素网格</li>
+                                <li>实现撤销/重做功能</li>
+                                <li>添加图片导入功能</li>
+                                <li>实现像素艺术分享功能</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">图形</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">CodeKid</div>
+            <p class="footer-text">专为12岁+青少年设计的编程学习平台</p>
+            <div class="footer-links">
+                <a href="kids.html">首页</a>
+                <a href="kids-tutorials.html">编程教程</a>
+                <a href="kids-projects.html">创意项目</a>
+                <a href="kids-resources.html">学习资源</a>
+            </div>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.6;">© 2026 CodeKid. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="kids-script.js"></script>
+</body>
+</html>

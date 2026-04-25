@@ -1,0 +1,2220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>编程教程 - CodeKid</title>
+    <link rel="stylesheet" href="kids-styles.css">
+</head>
+<body class="bg-gradient-blue">
+    <header id="header">
+        <nav>
+            <div class="logo">CodeKid</div>
+            <div class="nav-controls">
+                <ul>
+                    <li><a href="kids.html">首页</a></li>
+                    <li><a href="kids-tutorials.html" class="active">编程教程</a></li>
+                    <li><a href="kids-projects.html">创意项目</a></li>
+                    <li><a href="kids-resources.html">学习资源</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button class="theme-btn" data-theme="blue">🔵</button>
+                    <button class="theme-btn" data-theme="purple">🟣</button>
+                    <button class="theme-btn" data-theme="pink">💖</button>
+                    <button class="theme-btn" data-theme="dark">🌙</button>
+                    <button class="theme-btn" data-theme="light">☀️</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    适合12岁+的编程教程
+                </div>
+                <h1>开始你的<span class="highlight">编程之旅</span></h1>
+                <p>从基础开始，逐步掌握编程技能。这里有适合你年龄的编程教程，让学习编程变得有趣又简单！</p>
+                <div class="robot-reminder">
+                    <div class="robot-icon">🤖</div>
+                    <p>💡 提示：在代码块中，你可以使用 <strong>Ctrl+A</strong> 选择所有代码，然后 <strong>Ctrl+C</strong> 复制，<strong>Ctrl+V</strong> 粘贴到你的编辑器中。</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#python" class="btn-primary">Python教程</a>
+                    <a href="#scratch" class="btn-secondary">Scratch教程</a>
+                    <a href="#javascript" class="btn-tertiary">JavaScript</a>
+                    <a href="#java" class="btn-tertiary">Java</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-animation">
+                    <div class="code-line"># 编程就像魔法</div>
+                    <div class="code-line">def hello():</div>
+                    <div class="code-line">    print("你好，编程世界！")</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section tutorials-section">
+            <div class="section-header">
+                <h2>教程分类</h2>
+                <p>选择适合你的编程学习路径</p>
+            </div>
+            
+            <div id="python" class="tutorial-category">
+                <h3 class="category-title">🐍 Python编程</h3>
+                <p class="category-description">Python是最适合初学者的编程语言之一，语法简单易懂，功能强大。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Python基础入门</h4>
+                            <p>本教程将带你学习Python的基本语法，包括变量、数据类型、运算符等。你将学习如何编写你的第一个Python程序，了解Python的基本结构和语法规则。通过实际的例子，你将掌握Python的核心概念，为后续的学习打下坚实的基础。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Python的安装和环境配置</li>
+                                    <li>变量和数据类型（整数、浮点数、字符串、布尔值）</li>
+                                    <li>基本运算符（算术、比较、逻辑）</li>
+                                    <li>输入输出函数（print()和input()）</li>
+                                    <li>基本的编程概念和最佳实践</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code># 第一个Python程序
+print("Hello, CodeKid!")
+
+# 变量和数据类型
+name = "小明"
+age = 12
+height = 1.65
+is_student = True
+
+# 基本运算
+result = 10 + 5 * 2
+print("计算结果:", result)
+
+# 输入输出
+user_name = input("请输入你的名字: ")
+print("你好, " + user_name + "!")</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">02</div>
+                        <div class="tutorial-info">
+                            <h4>控制流与循环</h4>
+                            <p>本教程将带你学习Python的控制流语句，包括if条件判断、for循环和while循环。这些是编程中非常重要的概念，它们让程序能够根据不同的条件执行不同的代码，或者重复执行某些代码块。通过本教程的学习，你将能够编写更加灵活和强大的Python程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>if语句和条件判断</li>
+                                    <li>elif和else语句</li>
+                                    <li>for循环和range()函数</li>
+                                    <li>while循环和循环控制</li>
+                                    <li>循环嵌套和实际应用</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code># if语句示例
+age = 12
+if age >= 18:
+    print("你是成年人")
+elif age >= 13:
+    print("你是青少年")
+else:
+    print("你是儿童")
+
+# for循环示例
+print("计算1到10的和:")
+total = 0
+for i in range(1, 11):
+    total += i
+    print(f"当前数: {i}, 累计和: {total}")
+print(f"最终结果: {total}")
+
+# while循环示例
+print("倒计时:")
+countdown = 5
+while countdown > 0:
+    print(countdown)
+    countdown -= 1
+print("发射!")</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">03</div>
+                        <div class="tutorial-info">
+                            <h4>函数与模块</h4>
+                            <p>本教程将带你学习Python的函数和模块，这些是让代码更加模块化和可重用的重要概念。函数允许你将代码组织成可重复使用的块，模块则允许你将相关的函数和变量组织到单独的文件中。通过本教程的学习，你将能够编写更加结构化和易于维护的Python代码。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>函数的定义和调用</li>
+                                    <li>函数参数和返回值</li>
+                                    <li>默认参数和关键字参数</li>
+                                    <li>模块的导入和使用</li>
+                                    <li>创建和使用自己的模块</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code># 函数定义和调用
+def greet(name):
+    """问候函数"""
+    return f"你好, {name}!"
+
+# 调用函数
+message = greet("小明")
+print(message)
+
+# 带默认参数的函数
+def calculate_area(length, width=1):
+    """计算矩形面积"""
+    return length * width
+
+# 调用带默认参数的函数
+area1 = calculate_area(5, 3)
+area2 = calculate_area(5)  # 使用默认宽度
+print(f"面积1: {area1}, 面积2: {area2}")
+
+# 模块导入示例
+import math
+
+# 使用math模块的函数
+radius = 5
+area = math.pi * math.pow(radius, 2)
+print(f"圆的面积: {area}")
+
+# 从模块中导入特定函数
+from random import randint
+
+# 生成随机数
+random_number = randint(1, 100)
+print(f"随机数: {random_number}")</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">04</div>
+                        <div class="tutorial-info">
+                            <h4>Python小游戏开发</h4>
+                            <p>本教程将带你学习如何使用Python创建简单的游戏，如猜数字游戏、贪吃蛇等。游戏开发是学习编程的一种有趣方式，它结合了逻辑思维和创造力。通过本教程的学习，你将能够使用Python的基本概念来创建你自己的小游戏。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>猜数字游戏的设计和实现</li>
+                                    <li>贪吃蛇游戏的基本原理</li>
+                                    <li>游戏循环和用户输入处理</li>
+                                    <li>游戏状态管理和得分系统</li>
+                                    <li>游戏开发的最佳实践</li>
+                                </ul>
+                                <h5>示例代码 - 猜数字游戏：</h5>
+                                <pre><code>import random
+
+def guess_number():
+    """猜数字游戏"""
+    print("欢迎来到猜数字游戏！")
+    print("我已经想好了一个1到100之间的数字，你需要猜出来。")
+    
+    # 生成随机数
+    secret_number = random.randint(1, 100)
+    attempts = 0
+    
+    while True:
+        # 获取用户输入
+        guess = input("请输入你的猜测: ")
+        
+        # 验证输入
+        try:
+            guess = int(guess)
+        except ValueError:
+            print("请输入一个有效的数字！")
+            continue
+        
+        attempts += 1
+        
+        # 判断猜测结果
+        if guess < secret_number:
+            print("太小了！再试一次。")
+        elif guess > secret_number:
+            print("太大了！再试一次。")
+        else:
+            print(f"恭喜你！你猜对了！")
+            print(f"你用了{attempts}次尝试。")
+            break
+
+# 运行游戏
+if __name__ == "__main__":
+    guess_number()</code></pre>
+                                <h5>示例代码 - 简单贪吃蛇游戏：</h5>
+                                <pre><code>import pygame
+import random
+import sys
+
+# 初始化pygame
+pygame.init()
+
+# 游戏常量
+WIDTH, HEIGHT = 800, 600
+GRID_SIZE = 20
+GRID_WIDTH = WIDTH // GRID_SIZE
+GRID_HEIGHT = HEIGHT // GRID_SIZE
+
+# 颜色
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+GREEN = (0, 255, 0)
+RED = (255, 0, 0)
+
+# 创建游戏窗口
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("贪吃蛇游戏")
+
+# 游戏时钟
+clock = pygame.time.Clock()
+
+class Snake:
+    def __init__(self):
+        self.reset()
+    
+    def reset(self):
+        self.body = [(GRID_WIDTH // 2, GRID_HEIGHT // 2)]
+        self.direction = (1, 0)  # 初始向右移动
+    
+    def move(self):
+        # 获取头部位置
+        head_x, head_y = self.body[0]
+        
+        # 计算新头部位置
+        dx, dy = self.direction
+        new_head = ((head_x + dx) % GRID_WIDTH, (head_y + dy) % GRID_HEIGHT)
+        
+        # 移动蛇身
+        self.body.insert(0, new_head)
+        self.body.pop()
+    
+    def grow(self):
+        # 获取尾部位置
+        tail_x, tail_y = self.body[-1]
+        
+        # 在尾部添加一个新 segment
+        self.body.append((tail_x, tail_y))
+    
+    def draw(self):
+        for segment in self.body:
+            x, y = segment
+            pygame.draw.rect(screen, GREEN, (x * GRID_SIZE, y * GRID_SIZE, GRID_SIZE, GRID_SIZE))
+
+class Food:
+    def __init__(self, snake):
+        self.spawn(snake)
+    
+    def spawn(self, snake):
+        # 生成不在蛇身上的食物位置
+        while True:
+            self.position = (random.randint(0, GRID_WIDTH - 1), random.randint(0, GRID_HEIGHT - 1))
+            if self.position not in snake.body:
+                break
+    
+    def draw(self):
+        x, y = self.position
+        pygame.draw.rect(screen, RED, (x * GRID_SIZE, y * GRID_SIZE, GRID_SIZE, GRID_SIZE))
+
+def game_loop():
+    snake = Snake()
+    food = Food(snake)
+    score = 0
+    
+    while True:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                pygame.quit()
+                sys.exit()
+            elif event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_UP and snake.direction != (0, 1):
+                    snake.direction = (0, -1)
+                elif event.key == pygame.K_DOWN and snake.direction != (0, -1):
+                    snake.direction = (0, 1)
+                elif event.key == pygame.K_LEFT and snake.direction != (1, 0):
+                    snake.direction = (-1, 0)
+                elif event.key == pygame.K_RIGHT and snake.direction != (-1, 0):
+                    snake.direction = (1, 0)
+        
+        # 移动蛇
+        snake.move()
+        
+        # 检查是否吃到食物
+        if snake.body[0] == food.position:
+            snake.grow()
+            food.spawn(snake)
+            score += 1
+        
+        # 检查是否撞到自己
+        if snake.body[0] in snake.body[1:]:
+            print(f"游戏结束！你的得分是: {score}")
+            snake.reset()
+            food.spawn(snake)
+            score = 0
+        
+        # 绘制游戏
+        screen.fill(BLACK)
+        snake.draw()
+        food.draw()
+        
+        # 显示得分
+        font = pygame.font.Font(None, 36)
+        score_text = font.render(f"得分: {score}", True, WHITE)
+        screen.blit(score_text, (10, 10))
+        
+        # 更新显示
+        pygame.display.flip()
+        
+        # 控制游戏速度
+        clock.tick(10)
+
+# 运行游戏
+if __name__ == "__main__":
+    game_loop()</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 4小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="scratch" class="tutorial-category">
+                <h3 class="category-title">🎮 Scratch编程</h3>
+                <p class="category-description">Scratch是专为儿童设计的可视化编程工具，通过拖拽积木来编写程序。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Scratch基础</h4>
+                            <p>本教程将带你了解Scratch的界面，学习基本的积木块和编程概念。Scratch是一个可视化编程工具，通过拖拽积木来编写程序，非常适合初学者。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Scratch的界面介绍</li>
+                                    <li>基本积木块的使用</li>
+                                    <li>角色和背景的添加</li>
+                                    <li>基本的编程概念</li>
+                                    <li>第一个Scratch项目</li>
+                                </ul>
+                                <h5>Scratch界面介绍：</h5>
+                                <ol>
+                                    <li><strong>舞台区</strong>：显示你的项目效果的区域</li>
+                                    <li><strong>角色区</strong>：显示和管理项目中的角色</li>
+                                    <li><strong>积木区</strong>：包含各种功能的积木块</li>
+                                    <li><strong>脚本区</strong>：编写和组织积木块的区域</li>
+                                    <li><strong>控制面板</strong>：包含运行、停止等控制按钮</li>
+                                </ol>
+                                <h5>第一个Scratch项目：</h5>
+                                <p>创建一个简单的打招呼程序：</p>
+                                <pre><code>当绿旗被点击
+说 "你好，欢迎来到Scratch！" 2 秒
+移动 100 步
+旋转 180 度
+移动 100 步
+说 "再见！" 2 秒</code></pre>
+                                <h5>学习提示：</h5>
+                                <ul>
+                                    <li>尝试点击不同的积木类别，了解它们的功能</li>
+                                    <li>拖拽积木到脚本区，观察它们如何组合</li>
+                                    <li>点击绿旗按钮运行你的程序</li>
+                                    <li>修改积木参数，看看会发生什么变化</li>
+                                </ul>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 1.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">02</div>
+                        <div class="tutorial-info">
+                            <h4>动画与角色</h4>
+                            <p>本教程将带你学习如何在Scratch中创建角色，制作动画效果，以及添加声音效果。通过这些技能，你将能够创建更加生动有趣的Scratch项目。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>角色的创建和编辑</li>
+                                    <li>造型的添加和切换</li>
+                                    <li>动画效果的制作</li>
+                                    <li>声音的添加和控制</li>
+                                    <li>角色的交互行为</li>
+                                </ul>
+                                <h5>创建和编辑角色：</h5>
+                                <ol>
+                                    <li>点击右下角的"选择角色"按钮</li>
+                                    <li>从角色库中选择一个角色，或绘制自己的角色</li>
+                                    <li>点击角色，进入角色编辑模式</li>
+                                    <li>使用绘图工具修改角色的外观</li>
+                                </ol>
+                                <h5>制作动画效果：</h5>
+                                <p>使用造型切换创建行走动画：</p>
+                                <pre><code>当绿旗被点击
+重复执行
+    移动 10 步
+    下一个造型
+    等待 0.1 秒
+结束</code></pre>
+                                <h5>添加声音效果：</h5>
+                                <ol>
+                                    <li>点击角色的"声音"选项卡</li>
+                                    <li>点击"选择声音"按钮，从声音库中选择声音</li>
+                                    <li>在脚本中使用"播放声音"积木添加声音效果</li>
+                                </ol>
+                                <h5>示例代码：</h5>
+                                <pre><code>当绿旗被点击
+播放声音 "欢快" 等待完成
+说 "大家好！" 2 秒
+重复执行 10 次
+    移动 10 步
+    下一个造型
+    等待 0.1 秒
+结束
+播放声音 "胜利" 等待完成
+说 "我到终点了！" 2 秒</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">03</div>
+                        <div class="tutorial-info">
+                            <h4>Scratch游戏制作</h4>
+                            <p>本教程将带你学习如何使用Scratch创建简单的游戏，如迷宫、赛车、射击游戏等。游戏开发是Scratch的一个重要应用领域，通过本教程的学习，你将能够创建自己的游戏作品。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>游戏的基本结构和设计</li>
+                                    <li>迷宫游戏的制作</li>
+                                    <li>赛车游戏的制作</li>
+                                    <li>射击游戏的制作</li>
+                                    <li>游戏得分系统的实现</li>
+                                </ul>
+                                <h5>迷宫游戏制作：</h5>
+                                <p>创建一个简单的迷宫游戏，玩家需要控制角色找到出口：</p>
+                                <pre><code># 角色控制代码
+当绿旗被点击
+重复执行
+    如果按下 上 键
+        移动 10 步
+    如果按下 下 键
+        移动 -10 步
+    如果按下 左 键
+        向左旋转 15 度
+    如果按下 右 键
+        向右旋转 15 度
+    如果碰到 颜色 [墙壁颜色]
+        移动 -10 步
+    如果碰到 颜色 [出口颜色]
+        说 "你赢了！" 2 秒
+        停止全部脚本
+结束</code></pre>
+                                <h5>赛车游戏制作：</h5>
+                                <p>创建一个简单的赛车游戏，玩家需要控制赛车避开障碍物：</p>
+                                <pre><code># 赛车控制代码
+当绿旗被点击
+设置 x 为 -150
+设置 y 为 0
+重复执行
+    如果按下 左 键
+        改变 x 为 -5
+    如果按下 右 键
+        改变 x 为 5
+    如果碰到 边缘
+        说 "游戏结束！" 2 秒
+        停止全部脚本
+    如果碰到 [障碍物]
+        说 "游戏结束！" 2 秒
+        停止全部脚本
+结束
+
+# 障碍物移动代码
+当绿旗被点击
+重复执行
+    移动 10 步
+    如果碰到 边缘
+        移动到 x: (随机数 -200 到 200) y: 150
+结束</code></pre>
+                                <h5>射击游戏制作：</h5>
+                                <p>创建一个简单的射击游戏，玩家需要点击目标得分：</p>
+                                <pre><code># 目标代码
+当绿旗被点击
+重复执行
+    移动到 x: (随机数 -200 到 200) y: (随机数 -100 到 100)
+    等待 (随机数 1 到 3) 秒
+结束
+
+当角色被点击
+播放声音 "射击"
+移动到 x: (随机数 -200 到 200) y: (随机数 -100 到 100)
+增加 得分 1
+
+# 得分显示代码
+当绿旗被点击
+将 得分 设置为 0
+重复执行
+    说 (连接 "得分: " 和 得分) 0.1 秒
+结束</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">04</div>
+                        <div class="tutorial-info">
+                            <h4>互动故事创作</h4>
+                            <p>本教程将带你学习如何使用Scratch创建互动故事和动画，发挥你的创意。互动故事是Scratch的一个重要应用领域，通过本教程的学习，你将能够创建自己的互动故事作品。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>互动故事的基本结构</li>
+                                    <li>场景的创建和切换</li>
+                                    <li>角色对话的实现</li>
+                                    <li>用户选择和分支剧情</li>
+                                    <li>故事的开始和结束</li>
+                                </ul>
+                                <h5>创建互动故事：</h5>
+                                <p>创建一个简单的互动故事，玩家可以通过选择不同的选项来改变故事的发展：</p>
+                                <pre><code># 故事开始代码
+当绿旗被点击
+切换背景到 [场景1]
+移动到 x: 0 y: 0
+说 "你好，欢迎来到我的故事！" 2 秒
+说 "你在一个神秘的森林里，前方有两条路。" 3 秒
+说 "你选择哪条路？" 2 秒
+询问 "1. 左边的路 2. 右边的路" 并等待
+如果 回答 = "1"
+    广播 "选择左边"
+否则
+    广播 "选择右边"
+
+# 选择左边的代码
+当收到广播 "选择左边"
+切换背景到 [场景2]
+说 "你选择了左边的路，遇到了一只友好的精灵。" 3 秒
+说 "精灵给了你一个魔法药水。" 2 秒
+说 "你继续前进，找到了宝藏！" 3 秒
+说 "故事结束，你获得了幸福的结局！" 2 秒
+
+# 选择右边的代码
+当收到广播 "选择右边"
+切换背景到 [场景3]
+说 "你选择了右边的路，遇到了一只饥饿的狼。" 3 秒
+说 "你使用魔法药水吓跑了狼。" 2 秒
+说 "你继续前进，找到了宝藏！" 3 秒
+说 "故事结束，你获得了勇敢的结局！" 2 秒</code></pre>
+                                <h5>添加场景和背景：</h5>
+                                <ol>
+                                    <li>点击右下角的"选择背景"按钮</li>
+                                    <li>从背景库中选择适合的背景，或绘制自己的背景</li>
+                                    <li>使用"切换背景到"积木来切换不同的场景</li>
+                                </ol>
+                                <h5>实现角色对话：</h5>
+                                <ol>
+                                    <li>使用"说"积木来显示角色的对话</li>
+                                    <li>使用"等待"积木来控制对话的显示时间</li>
+                                    <li>使用"询问"积木来获取用户的选择</li>
+                                </ol>
+                                <h5>示例代码 - 多结局故事：</h5>
+                                <pre><code>当绿旗被点击
+设置 分数 为 0
+切换背景到 [开始场景]
+说 "你是一个勇敢的冒险者，来到了一个神秘的城堡。" 3 秒
+说 "城堡门口有三个门，你选择哪一个？" 2 秒
+询问 "1. 红色门 2. 蓝色门 3. 绿色门" 并等待
+
+如果 回答 = "1"
+    广播 "红色门"
+elif 回答 = "2"
+    广播 "蓝色门"
+else
+    广播 "绿色门"
+
+当收到广播 "红色门"
+切换背景到 [红色房间]
+说 "你进入了红色房间，发现了一个宝箱！" 2 秒
+说 "你获得了100金币！" 2 秒
+将 分数 增加 100
+说 "故事结束，你的得分是：" 1 秒
+说 (分数) 2 秒
+
+当收到广播 "蓝色门"
+切换背景到 [蓝色房间]
+说 "你进入了蓝色房间，发现了一个魔法书！" 2 秒
+说 "你学会了新魔法！" 2 秒
+将 分数 增加 150
+说 "故事结束，你的得分是：" 1 秒
+说 (分数) 2 秒
+
+当收到广播 "绿色门"
+切换背景到 [绿色房间]
+说 "你进入了绿色房间，发现了一个龙蛋！" 2 秒
+说 "龙蛋孵化了，你获得了一个龙宝宝！" 2 秒
+将 分数 增加 200
+说 "故事结束，你的得分是：" 1 秒
+说 (分数) 2 秒</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="web" class="tutorial-category">
+                <h3 class="category-title">🌐 网页开发</h3>
+                <p class="category-description">学习HTML、CSS和JavaScript，创建自己的网页和网站。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>HTML基础</h4>
+                            <p>本教程将带你学习HTML的基本标签和结构，创建基本的网页。HTML是网页的骨架，是网页开发的基础。通过本教程的学习，你将能够创建简单的网页结构。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>HTML的基本结构</li>
+                                    <li>常用HTML标签</li>
+                                    <li>文本格式化标签</li>
+                                    <li>链接和图片标签</li>
+                                    <li>列表和表格标签</li>
+                                </ul>
+                                <h5>HTML基本结构：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;我的第一个网页&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;欢迎来到我的网页&lt;/h1&gt;
+    &lt;p&gt;这是一个段落。&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>常用HTML标签：</h5>
+                                <ul>
+                                    <li><code>&lt;h1&gt;到&lt;h6&gt;</code> - 标题标签</li>
+                                    <li><code>&lt;p&gt;</code> - 段落标签</li>
+                                    <li><code>&lt;a&gt;</code> - 链接标签</li>
+                                    <li><code>&lt;img&gt;</code> - 图片标签</li>
+                                    <li><code>&lt;ul&gt;</code> - 无序列表</li>
+                                    <li><code>&lt;ol&gt;</code> - 有序列表</li>
+                                    <li><code>&lt;table&gt;</code> - 表格标签</li>
+                                </ul>
+                                <h5>创建第一个网页：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;我的个人网页&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;我的个人网页&lt;/h1&gt;
+    
+    &lt;h2&gt;关于我&lt;/h2&gt;
+    &lt;p&gt;大家好，我是一名12岁的学生，喜欢编程和游戏。&lt;/p&gt;
+    
+    &lt;h2&gt;我的爱好&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;编程&lt;/li&gt;
+        &lt;li&gt;游戏&lt;/li&gt;
+        &lt;li&gt;阅读&lt;/li&gt;
+        &lt;li&gt;运动&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;h2&gt;我的学习计划&lt;/h2&gt;
+    &lt;ol&gt;
+        &lt;li&gt;学习HTML基础&lt;/li&gt;
+        &lt;li&gt;学习CSS样式&lt;/li&gt;
+        &lt;li&gt;学习JavaScript&lt;/li&gt;
+        &lt;li&gt;创建个人网站&lt;/li&gt;
+    &lt;/ol&gt;
+    
+    &lt;h2&gt;我的照片&lt;/h2&gt;
+    &lt;img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=happy%2012%20year%20old%20student%20coding&image_size=square" alt="我的照片" width="200"&gt;
+    
+    &lt;h2&gt;联系我&lt;/h2&gt;
+    &lt;p&gt;点击 &lt;a href="mailto:example@example.com"&gt;这里&lt;/a&gt; 给我发邮件。&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>学习提示：</h5>
+                                <ul>
+                                    <li>使用文本编辑器（如Notepad++或VS Code）编写HTML代码</li>
+                                    <li>保存文件时使用.html扩展名</li>
+                                    <li>在浏览器中打开文件查看效果</li>
+                                    <li>尝试修改代码，观察变化</li>
+                                </ul>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">02</div>
+                        <div class="tutorial-info">
+                            <h4>CSS样式</h4>
+                            <p>本教程将带你学习CSS的基本语法和样式规则，为网页添加颜色、布局和样式。CSS是网页的美化工具，通过本教程的学习，你将能够创建美观的网页。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>CSS的基本语法</li>
+                                    <li>选择器的使用</li>
+                                    <li>颜色和字体样式</li>
+                                    <li>盒模型和布局</li>
+                                    <li>响应式设计基础</li>
+                                </ul>
+                                <h5>CSS基本语法：</h5>
+                                <pre><code>/* 选择器 { 属性: 值; } */
+h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
+
+p {
+    color: gray;
+    font-size: 16px;
+    line-height: 1.5;
+}</code></pre>
+                                <h5>添加CSS到HTML：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;CSS样式示例&lt;/title&gt;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="container"&gt;
+        &lt;h1&gt;CSS样式示例&lt;/h1&gt;
+        &lt;p&gt;这是一个普通的段落。&lt;/p&gt;
+        &lt;p class="highlight"&gt;这是一个高亮的段落。&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>CSS选择器：</h5>
+                                <ul>
+                                    <li><code>元素选择器</code> - 如 <code>h1 {}</code></li>
+                                    <li><code>类选择器</code> - 如 <code>.container {}</code></li>
+                                    <li><code>ID选择器</code> - 如 <code>#header {}</code></li>
+                                    <li><code>后代选择器</code> - 如 <code>.container p {}</code></li>
+                                </ul>
+                                <h5>常用CSS属性：</h5>
+                                <ul>
+                                    <li><code>color</code> - 文本颜色</li>
+                                    <li><code>background-color</code> - 背景颜色</li>
+                                    <li><code>font-size</code> - 字体大小</li>
+                                    <li><code>font-family</code> - 字体类型</li>
+                                    <li><code>margin</code> - 外边距</li>
+                                    <li><code>padding</code> - 内边距</li>
+                                    <li><code>border</code> - 边框</li>
+                                    <li><code>width</code> - 宽度</li>
+                                    <li><code>height</code> - 高度</li>
+                                    <li><code>text-align</code> - 文本对齐</li>
+                                </ul>
+                                <h5>创建一个美观的网页：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;我的个人网页&lt;/title&gt;
+    &lt;style&gt;
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .hobby-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .hobby-list li {
+            padding: 10px;
+            margin: 5px 0;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+        }
+        
+        .photo {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .photo img {
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;我的个人网页&lt;/h1&gt;
+    &lt;/header&gt;
+    
+    &lt;nav&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="#about"&gt;关于我&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#hobbies"&gt;我的爱好&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#photos"&gt;我的照片&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#contact"&gt;联系我&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/nav&gt;
+    
+    &lt;div class="container"&gt;
+        &lt;section id="about"&gt;
+            &lt;h2&gt;关于我&lt;/h2&gt;
+            &lt;p&gt;大家好，我是一名12岁的学生，喜欢编程和游戏。我正在学习HTML、CSS和JavaScript，希望将来能够成为一名优秀的程序员。&lt;/p&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="hobbies"&gt;
+            &lt;h2&gt;我的爱好&lt;/h2&gt;
+            &lt;ul class="hobby-list"&gt;
+                &lt;li&gt;编程 - 学习Python、HTML、CSS和JavaScript&lt;/li&gt;
+                &lt;li&gt;游戏 - 喜欢玩 Minecraft 和 Roblox&lt;/li&gt;
+                &lt;li&gt;阅读 - 喜欢看科幻小说和编程书籍&lt;/li&gt;
+                &lt;li&gt;运动 - 喜欢打篮球和游泳&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="photos"&gt;
+            &lt;h2&gt;我的照片&lt;/h2&gt;
+            &lt;div class="photo"&gt;
+                &lt;img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=happy%2012%20year%20old%20student%20coding&image_size=square" alt="我的照片" width="200"&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="contact"&gt;
+            &lt;h2&gt;联系我&lt;/h2&gt;
+            &lt;p&gt;你可以通过以下方式联系我：&lt;/p&gt;
+            &lt;p&gt;邮箱：example@example.com&lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 我的个人网页&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">03</div>
+                        <div class="tutorial-info">
+                            <h4>JavaScript基础</h4>
+                            <p>本教程将带你学习JavaScript的基本语法和功能，为网页添加交互功能。JavaScript是网页的交互引擎，通过本教程的学习，你将能够创建具有交互功能的网页。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>JavaScript的基本语法</li>
+                                    <li>变量和数据类型</li>
+                                    <li>函数和事件处理</li>
+                                    <li>DOM操作</li>
+                                    <li>基本的交互功能实现</li>
+                                </ul>
+                                <h5>JavaScript基本语法：</h5>
+                                <pre><code>// 变量声明
+let name = "小明";
+const age = 12;
+var isStudent = true;
+
+// 数据类型
+let number = 100; // 数字
+let text = "Hello";
+let isActive = false;
+let fruits = ["苹果", "香蕉", "橘子"];
+let person = {name: "小明", age: 12};
+
+// 函数
+function greet(name) {
+    return "你好，" + name + "!";
+}
+
+// 调用函数
+let message = greet("小明");
+console.log(message);</code></pre>
+                                <h5>添加JavaScript到HTML：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;JavaScript示例&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;JavaScript示例&lt;/h1&gt;
+    &lt;button id="greetBtn"&gt;点击我&lt;/button&gt;
+    &lt;p id="message"&gt;&lt;/p&gt;
+    
+    &lt;script&gt;
+        // 获取按钮元素
+        const greetBtn = document.getElementById('greetBtn');
+        const messageElement = document.getElementById('message');
+        
+        // 添加点击事件
+        greetBtn.addEventListener('click', function() {
+            messageElement.textContent = '你好，欢迎学习JavaScript！';
+            messageElement.style.color = 'blue';
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>DOM操作：</h5>
+                                <ul>
+                                    <li><code>document.getElementById()</code> - 通过ID获取元素</li>
+                                    <li><code>document.querySelector()</code> - 通过选择器获取元素</li>
+                                    <li><code>element.textContent</code> - 修改元素文本</li>
+                                    <li><code>element.style</code> - 修改元素样式</li>
+                                    <li><code>element.addEventListener()</code> - 添加事件监听器</li>
+                                </ul>
+                                <h5>创建交互功能：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;交互功能示例&lt;/title&gt;
+    &lt;style&gt;
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            margin: 20px;
+            cursor: pointer;
+        }
+        
+        .hidden {
+            display: none;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;交互功能示例&lt;/h1&gt;
+    
+    &lt;div class="box" id="colorBox"&gt;&lt;/div&gt;
+    &lt;p&gt;点击方块改变颜色&lt;/p&gt;
+    
+    &lt;button id="toggleBtn"&gt;显示/隐藏文本&lt;/button&gt;
+    &lt;p id="toggleText" class="hidden"&gt;这段文本可以显示或隐藏&lt;/p&gt;
+    
+    &lt;input type="text" id="nameInput" placeholder="请输入你的名字"&gt;
+    &lt;button id="submitBtn"&gt;提交&lt;/button&gt;
+    &lt;p id="greeting"&gt;&lt;/p&gt;
+    
+    &lt;script&gt;
+        // 颜色切换功能
+        const colorBox = document.getElementById('colorBox');
+        const colors = ['red', 'blue', 'green', 'yellow', 'purple'];
+        let currentColorIndex = 0;
+        
+        colorBox.addEventListener('click', function() {
+            currentColorIndex = (currentColorIndex + 1) % colors.length;
+            colorBox.style.backgroundColor = colors[currentColorIndex];
+        });
+        
+        // 显示/隐藏功能
+        const toggleBtn = document.getElementById('toggleBtn');
+        const toggleText = document.getElementById('toggleText');
+        
+        toggleBtn.addEventListener('click', function() {
+            toggleText.classList.toggle('hidden');
+        });
+        
+        // 表单提交功能
+        const submitBtn = document.getElementById('submitBtn');
+        const nameInput = document.getElementById('nameInput');
+        const greeting = document.getElementById('greeting');
+        
+        submitBtn.addEventListener('click', function() {
+            const name = nameInput.value;
+            if (name) {
+                greeting.textContent = '你好，' + name + '！欢迎来到我的网页。';
+            } else {
+                greeting.textContent = '请输入你的名字。';
+            }
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>JavaScript事件：</h5>
+                                <ul>
+                                    <li><code>click</code> - 点击事件</li>
+                                    <li><code>mouseover</code> - 鼠标悬停事件</li>
+                                    <li><code>mouseout</code> - 鼠标离开事件</li>
+                                    <li><code>keydown</code> - 键盘按下事件</li>
+                                    <li><code>load</code> - 页面加载事件</li>
+                                </ul>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">04</div>
+                        <div class="tutorial-info">
+                            <h4>个人网站创建</h4>
+                            <p>本教程将带你创建一个完整的个人网站，展示你的作品和兴趣。这是一个综合性项目，将之前学习的HTML、CSS和JavaScript知识结合起来，创建一个功能完整、美观的个人网站。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>网站规划和设计</li>
+                                    <li>HTML结构搭建</li>
+                                    <li>CSS样式美化</li>
+                                    <li>JavaScript交互功能</li>
+                                    <li>网站部署和发布</li>
+                                </ul>
+                                <h5>网站规划：</h5>
+                                <ol>
+                                    <li><strong>确定网站主题</strong>：个人介绍、作品集、博客等</li>
+                                    <li><strong>设计网站结构</strong>：首页、关于我、作品集、博客、联系我等</li>
+                                    <li><strong>选择颜色方案</strong>：主色调、辅助色、中性色</li>
+                                    <li><strong>规划网站功能</strong>：导航菜单、响应式设计、交互功能等</li>
+                                </ol>
+                                <h5>创建个人网站：</h5>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;我的个人网站&lt;/title&gt;
+    &lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #f0f0f0;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(52, 152, 219, 0.8), rgba(52, 152, 219, 0.9)), 
+                        url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20coding%20background&image_size=landscape_16_9');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        
+        section {
+            margin-bottom: 4rem;
+        }
+        
+        h2 {
+            color: #3498db;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .about-content {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .about-image img {
+            border-radius: 50%;
+            width: 200px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .project-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .project-card h3 {
+            color: #3498db;
+            margin-bottom: 0.5rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .skill-tag {
+            background: #3498db;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        button:hover {
+            background: #2980b9;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;
+            &lt;div class="logo"&gt;我的网站&lt;/div&gt;
+            &lt;ul class="nav-links"&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;首页&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;关于我&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#projects"&gt;作品集&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#skills"&gt;技能&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;联系我&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;section id="home" class="hero"&gt;
+        &lt;h1&gt;你好，我是一名小程序员&lt;/h1&gt;
+        &lt;p&gt;我喜欢编程、游戏和创造有趣的东西。欢迎来到我的个人网站！&lt;/p&gt;
+    &lt;/section&gt;
+    
+    &lt;div class="container"&gt;
+        &lt;section id="about"&gt;
+            &lt;h2&gt;关于我&lt;/h2&gt;
+            &lt;div class="about-content"&gt;
+                &lt;div class="about-text"&gt;
+                    &lt;p&gt;大家好，我是一名12岁的学生，热爱编程和游戏开发。我正在学习Python、HTML、CSS和JavaScript，希望将来能够成为一名优秀的程序员。&lt;/p&gt;
+                    &lt;p&gt;我喜欢解决问题，创造有趣的项目，并且乐于分享我的学习经验。通过编程，我学会了如何思考、如何解决问题，以及如何将创意转化为现实。&lt;/p&gt;
+                &lt;/div&gt;
+                &lt;div class="about-image"&gt;
+                    &lt;img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=happy%2012%20year%20old%20student%20coding&image_size=square" alt="我的照片"&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="projects"&gt;
+            &lt;h2&gt;我的作品&lt;/h2&gt;
+            &lt;div class="projects-grid"&gt;
+                &lt;div class="project-card"&gt;
+                    &lt;h3&gt;猜数字游戏&lt;/h3&gt;
+                    &lt;p&gt;使用Python创建的猜数字游戏，玩家需要猜测程序生成的随机数字。&lt;/p&gt;
+                    &lt;div class="skills"&gt;
+                        &lt;span class="skill-tag"&gt;Python&lt;/span&gt;
+                        &lt;span class="skill-tag"&gt;游戏开发&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="project-card"&gt;
+                    &lt;h3&gt;个人日记程序&lt;/h3&gt;
+                    &lt;p&gt;使用Python创建的日记程序，可以添加、查看和删除日记条目。&lt;/p&gt;
+                    &lt;div class="skills"&gt;
+                        &lt;span class="skill-tag"&gt;Python&lt;/span&gt;
+                        &lt;span class="skill-tag"&gt;文件操作&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="project-card"&gt;
+                    &lt;h3&gt;Scratch动画&lt;/h3&gt;
+                    &lt;p&gt;使用Scratch创建的互动动画故事，包含多个角色和场景。&lt;/p&gt;
+                    &lt;div class="skills"&gt;
+                        &lt;span class="skill-tag"&gt;Scratch&lt;/span&gt;
+                        &lt;span class="skill-tag"&gt;动画&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="skills"&gt;
+            &lt;h2&gt;我的技能&lt;/h2&gt;
+            &lt;div class="skills"&gt;
+                &lt;span class="skill-tag"&gt;Python&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;HTML&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;CSS&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;JavaScript&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;Scratch&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;游戏开发&lt;/span&gt;
+                &lt;span class="skill-tag"&gt;问题解决&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="contact"&gt;
+            &lt;h2&gt;联系我&lt;/h2&gt;
+            &lt;div class="contact-form"&gt;
+                &lt;form id="contactForm"&gt;
+                    &lt;div class="form-group"&gt;
+                        &lt;label for="name"&gt;姓名&lt;/label&gt;
+                        &lt;input type="text" id="name" name="name" required&gt;
+                    &lt;/div&gt;
+                    &lt;div class="form-group"&gt;
+                        &lt;label for="email"&gt;邮箱&lt;/label&gt;
+                        &lt;input type="email" id="email" name="email" required&gt;
+                    &lt;/div&gt;
+                    &lt;div class="form-group"&gt;
+                        &lt;label for="message"&gt;留言&lt;/label&gt;
+                        &lt;textarea id="message" name="message" rows="4" required&gt;&lt;/textarea&gt;
+                    &lt;/div&gt;
+                    &lt;button type="submit"&gt;发送留言&lt;/button&gt;
+                &lt;/form&gt;
+                &lt;p id="formMessage"&gt;&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 我的个人网站 | 由我自己设计和开发&lt;/p&gt;
+    &lt;/footer&gt;
+    
+    &lt;script&gt;
+        // 表单提交处理
+        const contactForm = document.getElementById('contactForm');
+        const formMessage = document.getElementById('formMessage');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            // 模拟表单提交
+            formMessage.textContent = '谢谢你的留言，' + name + '！我会尽快回复你。';
+            formMessage.style.color = 'green';
+            
+            // 重置表单
+            contactForm.reset();
+            
+            // 3秒后清除消息
+            setTimeout(() => {
+                formMessage.textContent = '';
+            }, 3000);
+        });
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // 页面加载动画
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                <h5>网站部署：</h5>
+                                <ol>
+                                    <li><strong>本地测试</strong>：在浏览器中打开HTML文件测试网站功能</li>
+                                    <li><strong>选择托管服务</strong>：GitHub Pages、Vercel、Netlify等</li>
+                                    <li><strong>上传文件</strong>：将HTML、CSS和JavaScript文件上传到托管服务</li>
+                                    <li><strong>获取域名</strong>：使用托管服务提供的免费域名或购买自定义域名</li>
+                                    <li><strong>分享网站</strong>：将网站链接分享给朋友和家人</li>
+                                </ol>
+                                <h5>扩展功能：</h5>
+                                <ul>
+                                    <li>添加更多作品展示</li>
+                                    <li>创建博客页面分享学习心得</li>
+                                    <li>添加暗色模式切换功能</li>
+                                    <li>集成社交媒体链接</li>
+                                    <li>添加访问统计功能</li>
+                                </ul>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 4小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="javascript" class="tutorial-category">
+                <h3 class="category-title">⚡ JavaScript编程</h3>
+                <p class="category-description">JavaScript是网页开发的核心语言，用于创建交互式网页。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>JavaScript基础入门</h4>
+                            <p>本教程将带你学习JavaScript的基本语法和概念，为网页添加交互功能。JavaScript是网页的交互引擎，通过本教程的学习，你将能够创建具有交互功能的网页。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>JavaScript的基本语法</li>
+                                    <li>变量和数据类型</li>
+                                    <li>函数和事件处理</li>
+                                    <li>DOM操作</li>
+                                    <li>基本的交互功能实现</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 变量声明
+let name = "小明";
+const age = 12;
+var isStudent = true;
+
+// 数据类型
+let number = 100; // 数字
+let text = "Hello";
+let isActive = false;
+let fruits = ["苹果", "香蕉", "橘子"];
+let person = {name: "小明", age: 12};
+
+// 函数
+function greet(name) {
+    return "你好，" + name + "!";
+}
+
+// 调用函数
+let message = greet("小明");
+console.log(message);</code></pre>
+                                <h5>DOM操作示例：</h5>
+                                <pre><code>// 获取元素
+const button = document.getElementById('myButton');
+const output = document.getElementById('output');
+
+// 添加点击事件
+button.addEventListener('click', function() {
+    output.textContent = '按钮被点击了！';
+    output.style.color = 'blue';
+});</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">02</div>
+                        <div class="tutorial-info">
+                            <h4>JavaScript进阶</h4>
+                            <p>本教程将带你学习JavaScript的高级特性，包括对象、数组方法、异步编程等。通过本教程的学习，你将能够编写更加复杂和高效的JavaScript代码。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>对象和原型</li>
+                                    <li>数组方法（map, filter, reduce）</li>
+                                    <li>异步编程（setTimeout, Promise）</li>
+                                    <li>ES6+特性</li>
+                                    <li>模块化编程</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 数组方法
+const numbers = [1, 2, 3, 4, 5];
+
+// map - 映射数组
+const doubled = numbers.map(num => num * 2);
+console.log(doubled); // [2, 4, 6, 8, 10]
+
+// filter - 过滤数组
+const evenNumbers = numbers.filter(num => num % 2 === 0);
+console.log(evenNumbers); // [2, 4]
+
+// reduce - 归约数组
+const sum = numbers.reduce((total, num) => total + num, 0);
+console.log(sum); // 15
+
+// ES6箭头函数
+const add = (a, b) => a + b;
+console.log(add(5, 3)); // 8
+
+// Promise
+function fetchData() {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve("数据获取成功！");
+        }, 1000);
+    });
+}
+
+fetchData().then(data => console.log(data));</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="java" class="tutorial-category">
+                <h3 class="category-title">☕ Java编程</h3>
+                <p class="category-description">Java是一种广泛使用的面向对象编程语言，适合构建大型应用。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Java基础入门</h4>
+                            <p>本教程将带你学习Java的基本语法和概念，包括类、对象、继承等面向对象编程的核心概念。Java是一种强类型语言，通过本教程的学习，你将能够编写基本的Java程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Java的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>类和对象</li>
+                                    <li>继承和多态</li>
+                                    <li>异常处理</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 第一个Java程序
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, CodeKid!");
+    }
+}
+
+// 类和对象
+class Person {
+    String name;
+    int age;
+    
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    
+    public void introduce() {
+        System.out.println("你好，我是" + name + "，今年" + age + "岁。");
+    }
+}
+
+// 使用类
+public class Main {
+    public static void main(String[] args) {
+        Person person = new Person("小明", 12);
+        person.introduce();
+    }
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">02</div>
+                        <div class="tutorial-info">
+                            <h4>Java进阶</h4>
+                            <p>本教程将带你学习Java的高级特性，包括集合框架、多线程、IO操作等。通过本教程的学习，你将能够编写更加复杂和高效的Java程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>集合框架（List, Set, Map）</li>
+                                    <li>多线程编程</li>
+                                    <li>IO操作和文件处理</li>
+                                    <li>泛型和注解</li>
+                                    <li>网络编程基础</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 集合框架
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class CollectionExample {
+    public static void main(String[] args) {
+        // ArrayList
+        List<String> fruits = new ArrayList<>();
+        fruits.add("苹果");
+        fruits.add("香蕉");
+        fruits.add("橘子");
+        
+        for (String fruit : fruits) {
+            System.out.println(fruit);
+        }
+        
+        // HashMap
+        Map<String, Integer> scores = new HashMap<>();
+        scores.put("小明", 95);
+        scores.put("小红", 90);
+        scores.put("小刚", 85);
+        
+        System.out.println("小明的分数：" + scores.get("小明"));
+    }
+}
+
+// 多线程
+class MyThread extends Thread {
+    public void run() {
+        for (int i = 0; i < 5; i++) {
+            System.out.println(Thread.currentThread().getName() + ": " + i);
+            try {
+                Thread.sleep(1000);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+}
+
+public class ThreadExample {
+    public static void main(String[] args) {
+        MyThread thread1 = new MyThread();
+        MyThread thread2 = new MyThread();
+        
+        thread1.start();
+        thread2.start();
+    }
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 中级</span>
+                                <span class="duration">时长: 4小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="cpp" class="tutorial-category">
+                <h3 class="category-title">⚙️ C++编程</h3>
+                <p class="category-description">C++是一种高性能编程语言，适合游戏开发和系统编程。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>C++基础入门</h4>
+                            <p>本教程将带你学习C++的基本语法和概念，包括变量、函数、类等。C++是一种高性能语言，通过本教程的学习，你将能够编写基本的C++程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>C++的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>函数和指针</li>
+                                    <li>类和对象</li>
+                                    <li>运算符重载</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 第一个C++程序
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello, CodeKid!" << endl;
+    return 0;
+}
+
+// 函数
+int add(int a, int b) {
+    return a + b;
+}
+
+// 类
+class Person {
+private:
+    string name;
+    int age;
+public:
+    Person(string n, int a) {
+        name = n;
+        age = a;
+    }
+    
+    void introduce() {
+        cout << "你好，我是" << name << "，今年" << age << "岁。" << endl;
+    }
+};
+
+// 使用类
+int main() {
+    Person person("小明", 12);
+    person.introduce();
+    return 0;
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="csharp" class="tutorial-category">
+                <h3 class="category-title">🔷 C#编程</h3>
+                <p class="category-description">C#是Microsoft开发的编程语言，适合Windows应用开发。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>C#基础入门</h4>
+                            <p>本教程将带你学习C#的基本语法和概念，包括变量、函数、类等。C#是一种现代编程语言，通过本教程的学习，你将能够编写基本的C#程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>C#的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>函数和委托</li>
+                                    <li>类和对象</li>
+                                    <li>继承和多态</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 第一个C#程序
+using System;
+
+class Program {
+    static void Main(string[] args) {
+        Console.WriteLine("Hello, CodeKid!");
+    }
+}
+
+// 类
+class Person {
+    public string Name { get; set; }
+    public int Age { get; set; }
+    
+    public Person(string name, int age) {
+        Name = name;
+        Age = age;
+    }
+    
+    public void Introduce() {
+        Console.WriteLine($"你好，我是{Name}，今年{Age}岁。");
+    }
+}
+
+// 使用类
+class Program {
+    static void Main(string[] args) {
+        Person person = new Person("小明", 12);
+        person.Introduce();
+    }
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="ruby" class="tutorial-category">
+                <h3 class="category-title">💎 Ruby编程</h3>
+                <p class="category-description">Ruby是一种简洁优雅的编程语言，以其可读性和表达力著称。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Ruby基础入门</h4>
+                            <p>本教程将带你学习Ruby的基本语法和概念，包括变量、函数、类等。Ruby是一种优雅的语言，通过本教程的学习，你将能够编写基本的Ruby程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Ruby的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>方法和块</li>
+                                    <li>类和对象</li>
+                                    <li>模块和混合</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code># 第一个Ruby程序
+puts "Hello, CodeKid!"
+
+# 变量和数据类型
+name = "小明"
+age = 12
+is_student = true
+
+# 方法
+def greet(name)
+  "你好，#{name}!"
+end
+
+# 调用方法
+message = greet("小明")
+puts message
+
+# 类
+class Person
+  attr_accessor :name, :age
+  
+  def initialize(name, age)
+    @name = name
+    @age = age
+  end
+  
+  def introduce
+    puts "你好，我是#{@name}，今年#{@age}岁。"
+  end
+end
+
+# 使用类
+person = Person.new("小明", 12)
+person.introduce
+
+# 数组和迭代
+fruits = ["苹果", "香蕉", "橘子"]
+fruits.each do |fruit|
+  puts "我喜欢#{fruit}"
+end</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="go" class="tutorial-category">
+                <h3 class="category-title">🐹 Go编程</h3>
+                <p class="category-description">Go是Google开发的现代编程语言，以其简洁性和并发性能著称。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Go基础入门</h4>
+                            <p>本教程将带你学习Go的基本语法和概念，包括变量、函数、结构体等。Go是一种现代语言，通过本教程的学习，你将能够编写基本的Go程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Go的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>函数和接口</li>
+                                    <li>结构体和方法</li>
+                                    <li>并发编程基础</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 第一个Go程序
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, CodeKid!")
+}
+
+// 函数
+func add(a, b int) int {
+    return a + b
+}
+
+// 结构体
+type Person struct {
+    Name string
+    Age  int
+}
+
+// 方法
+func (p Person) Introduce() {
+    fmt.Printf("你好，我是%s，今年%d岁。\n", p.Name, p.Age)
+}
+
+// 使用结构体和方法
+func main() {
+    person := Person{Name: "小明", Age: 12}
+    person.Introduce()
+    
+    sum := add(5, 3)
+    fmt.Println("5 + 3 =", sum)
+}
+
+// 切片和迭代
+func main() {
+    fruits := []string{"苹果", "香蕉", "橘子"}
+    for _, fruit := range fruits {
+        fmt.Println("我喜欢", fruit)
+    }
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 2.5小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="rust" class="tutorial-category">
+                <h3 class="category-title">🦀 Rust编程</h3>
+                <p class="category-description">Rust是一种安全、并发的系统编程语言，以其内存安全特性著称。</p>
+                
+                <div class="tutorial-list">
+                    <div class="tutorial-item">
+                        <div class="tutorial-number">01</div>
+                        <div class="tutorial-info">
+                            <h4>Rust基础入门</h4>
+                            <p>本教程将带你学习Rust的基本语法和概念，包括变量、函数、所有权等。Rust是一种安全的语言，通过本教程的学习，你将能够编写基本的Rust程序。</p>
+                            <div class="tutorial-content">
+                                <h5>课程内容：</h5>
+                                <ul>
+                                    <li>Rust的安装和环境配置</li>
+                                    <li>基本语法和数据类型</li>
+                                    <li>所有权和借用</li>
+                                    <li>结构体和枚举</li>
+                                    <li>错误处理</li>
+                                </ul>
+                                <h5>示例代码：</h5>
+                                <pre><code>// 第一个Rust程序
+fn main() {
+    println!("Hello, CodeKid!");
+}
+
+// 函数
+fn add(a: i32, b: i32) -> i32 {
+    a + b
+}
+
+// 结构体
+struct Person {
+    name: String,
+    age: u32,
+}
+
+impl Person {
+    // 关联函数
+    fn new(name: String, age: u32) -> Self {
+        Person {
+            name,
+            age,
+        }
+    }
+    
+    // 方法
+    fn introduce(&self) {
+        println!("你好，我是{}，今年{}岁。", self.name, self.age);
+    }
+}
+
+// 使用结构体
+fn main() {
+    let person = Person::new(String::from("小明"), 12);
+    person.introduce();
+    
+    let sum = add(5, 3);
+    println!("5 + 3 = {}", sum);
+}
+
+// 向量和迭代
+fn main() {
+    let fruits = vec!["苹果", "香蕉", "橘子"];
+    for fruit in &fruits {
+        println!("我喜欢{}", fruit);
+    }
+}</code></pre>
+                            </div>
+                            <div class="tutorial-meta">
+                                <span class="difficulty">难度: 初级</span>
+                                <span class="duration">时长: 3小时</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">CodeKid</div>
+            <p class="footer-text">专为12岁+青少年设计的编程学习平台</p>
+            <div class="footer-links">
+                <a href="kids.html">首页</a>
+                <a href="kids-tutorials.html">编程教程</a>
+                <a href="kids-projects.html">创意项目</a>
+                <a href="kids-resources.html">学习资源</a>
+            </div>
+            <p class="footer-text" style="margin-top: 2rem; opacity: 0.6;">© 2026 CodeKid. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="kids-script.js"></script>
+</body>
+</html>
